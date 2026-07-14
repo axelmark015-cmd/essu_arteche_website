@@ -1,0 +1,430 @@
+/* Profile page layout for ESSU-AEC */
+:root {
+    --bg: #e6eff9;
+    --surface: #ffffff;
+    --surface-strong: #eef4fb;
+    --text: #172c4a;
+    --muted: #5e718f;
+    --primary: #1d4ed8;
+    --primary-soft: #dbeafe;
+    --accent: #f8c200;
+    --border: rgba(29, 78, 216, 0.18);
+    --radius: 22px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top, #081a3b 0%, #112b61 32%, #e5effc 120%);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* small utility to center content */
+.container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.page-header {
+    background: linear-gradient(180deg, #06152f 0%, #123054 100%);
+    padding: 90px 24px 44px;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-header::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 6px;
+    background: var(--accent);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.header-content {
+    max-width: 980px;
+    margin: 0 auto;
+    display: grid;
+    gap: 18px;
+    justify-items: center;
+    text-align: center;
+    padding: 0 16px;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: clamp(2.5rem, 4vw, 4rem);
+    color: white;
+    letter-spacing: 0.02em;
+    line-height: 1.05;
+}
+
+.header-content .eyebrow {
+    margin: 0;
+    color: #f8c200;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+}
+
+.header-content .intro {
+    max-width: 760px;
+    margin: 0;
+    color: #ccd8f0;
+    font-size: 1rem;
+}
+
+.profile-card {
+    padding: 36px;
+    background: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 35px 95px rgba(8, 15, 44, 0.18);
+    display: grid;
+    gap: 30px;
+    align-items: start;
+    grid-template-columns: 240px 1fr;
+    width: min(100%, 980px);
+    border: 1px solid rgba(255,255,255,0.55);
+    margin-top: 24px;
+    position: relative;
+}
+
+.profile-card::before {
+    content: "Profile Picture";
+    position: absolute;
+    top: calc(36px + 200px + 14px);
+    left: 0;
+    width: 240px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.profile-details {
+    position: relative;
+    padding-top: 30px;
+}
+
+.profile-details::before {
+    content: "Personal Information";
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.profile-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid rgba(248, 194, 0, 0.22);
+    box-shadow: 0 16px 32px rgba(23, 57, 109, 0.12);
+}
+
+.profile-details p {
+    margin: 0 0 0.95rem;
+    font-size: 0.96rem;
+    color: #2b3f63;
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+}
+
+.profile-details p span {
+    display: inline-flex;
+    min-width: 150px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.site-nav {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    background: rgba(255,255,255,0.88);
+    border: 1px solid rgba(29,78,216,0.12);
+    align-items: center;
+    border-radius: 999px;
+    box-shadow: 0 16px 40px rgba(15,23,42,0.06);
+}
+
+.site-nav a {
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: rgba(31, 78, 216, 0.12);
+    color: var(--primary);
+    font-weight: 600;
+    transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+.site-nav a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(23,57,109,0.12);
+    background: rgba(29, 78, 216, 0.18);
+}
+
+.page-content {
+    max-width: 1080px;
+    margin: 24px auto 40px;
+    padding: 0 24px;
+    display: grid;
+    gap: 32px;
+    position: relative;
+    z-index: 2;
+}
+
+.page-content::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top, rgba(255, 255, 255, 0.8), transparent 45%),
+                radial-gradient(circle at bottom right, rgba(244, 250, 255, 0.95), transparent 35%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+.section {
+    display: grid;
+    gap: 20px;
+}
+
+.grid-section {
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.bio-card,
+.subjects-card,
+.form-section,
+.location-section {
+    background: var(--surface);
+    border: 1px solid rgba(23,57,109,0.08);
+    border-radius: var(--radius);
+    padding: 26px;
+    box-shadow: 0 18px 40px rgba(23, 57, 109, 0.05);
+}
+
+.bio-card h2,
+.subjects-card h2,
+.section-header h2,
+.location-section h2 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.bio-card ul {
+    display: grid;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 16px 0 0;
+}
+
+.bio-card ul li {
+    background: var(--surface-strong);
+    padding: 12px 14px;
+    border-radius: 10px;
+    color: var(--text);
+}
+
+.subjects-card table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.subjects-card th,
+.subjects-card td {
+    text-align: left;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.subjects-card th {
+    background: rgba(29, 78, 216, 0.15);
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.section-header p {
+    margin: 0.5rem 0 0;
+    color: var(--muted);
+}
+
+.form-grid {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.form-grid label {
+    display: grid;
+    gap: 10px;
+}
+
+.form-grid label span,
+.form-grid fieldset legend {
+    font-weight: 700;
+    color: var(--text);
+}
+
+.form-grid input:not([type="checkbox"]):not([type="radio"]),
+.form-grid select,
+.form-grid textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-strong);
+    color: var(--text);
+    transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.form-grid input:focus,
+.form-grid select:focus,
+.form-grid textarea:focus {
+    outline: 2px solid rgba(29, 78, 216, 0.35);
+    border-color: rgba(29, 78, 216, 0.45);
+}
+
+.form-grid fieldset {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    background: #f8fafc;
+}
+
+.form-grid fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+button {
+    border: none;
+    border-radius: 12px;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-weight: 700;
+    color: #fff;
+    background: var(--primary);
+    transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
+    box-shadow: 0 10px 20px rgba(23,57,109,0.12);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: #1b3f7c;
+    box-shadow: 0 16px 24px rgba(23,57,109,0.18);
+}
+
+button.secondary {
+    background: #64748b;
+}
+/* reusable button class for links */
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--primary);color:#fff;font-weight:700;text-decoration:none}
+.btn.secondary{background:#64748b}
+ 
+
+.location-section .map-wrapper {
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 280px;
+}
+
+.location-section iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    border: 0;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px 24px 40px;
+    color: var(--muted);
+}
+
+@media (max-width: 860px) {
+    .grid-section,
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .profile-details p span {
+        display: block;
+        margin-bottom: 0.25rem;
+    }
+
+    .profile-card img{width:120px;height:120px;margin:0 auto}
+}
+
+@media (max-width: 600px) {
+    .page-header,
+    .site-nav,
+    .page-content,
+    .site-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .site-nav {
+        justify-content: stretch;
+    }
+
+    .site-nav a {
+        flex: 1 1 auto;
+        text-align: center;
+    }
+}

@@ -1,0 +1,142 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.container{
+    width:850px;
+    background:#fff;
+    border:2px solid #333;
+}
+
+/* HEADER */
+
+.header{
+    border-bottom:2px solid #333;
+    text-align:center;
+    padding:40px;
+    background:#1e3a8a;
+    color:white;
+}
+
+/* NAVIGATION */
+
+.nav{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:18px;
+    border-bottom:2px solid #333;
+    background:#2563eb;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav a:hover{
+    text-decoration:underline;
+}
+
+/* BIOGRAPHY + SUBJECTS */
+
+.content{
+    display:flex;
+}
+
+.box{
+    width:50%;
+    min-height:260px;
+    padding:30px;
+}
+
+.box:first-child{
+    border-right:2px solid #333;
+}
+
+.box h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.box ul{
+    margin-left:20px;
+    line-height:2;
+}
+
+/* CONTACT */
+
+.contact{
+    border-top:2px solid #333;
+    padding:40px;
+}
+
+.contact h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+textarea{
+    padding:12px;
+    border:1px solid #888;
+    border-radius:5px;
+}
+
+button{
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* LOCATION */
+
+.location{
+    border-top:2px solid #333;
+    padding:40px;
+}
+
+.location h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.location iframe{
+    width:100%;
+    height:300px;
+    border:0;
+}
+
+/* FOOTER */
+
+.footer{
+    border-top:2px solid #333;
+    text-align:center;
+    padding:25px;
+    background:#1e3a8a;
+    color:white;
+}

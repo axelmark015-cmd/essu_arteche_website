@@ -1,406 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Profile - ESSU AEC</title>
-
-    <!-- Site styles -->
-    <link rel="stylesheet" href="about_style.css">
-
-    <!-- Icons + fonts (used across site) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
-
-    <style>
-        /* Page-specific styles (kept minimal) */
-        .profile-wrap {
-            padding: 100px 0 80px;
-        }
-        .profile-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 28px;
-            align-items: start;
-        }
-        .profile-card {
-            background: #ffffff;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-            padding: 24px;
-        }
-        .profile-head {
-            display: flex;
-            gap: 18px;
-            align-items: center;
-            margin-bottom: 16px;
-        }
-        .profile-avatar {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 5px solid #f5f7fa;
-            flex: 0 0 auto;
-        }
-        .profile-avatar img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .profile-meta h1 {
-            margin: 0;
-            font-size: 2rem;
-        }
-        .tag {
-            display: inline-block;
-            padding: 6px 12px;
-            border-radius: 999px;
-            background: rgba(20, 79, 22, 0.08);
-            color: #144f16ff;
-            font-weight: 700;
-            margin-top: 10px;
-        }
-        .muted { color: #666; }
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 10px;
-        }
-        .chip {
-            background: #f5f7fa;
-            border: 1px solid rgba(20, 79, 22, 0.15);
-            border-radius: 999px;
-            padding: 6px 10px;
-            font-weight: 600;
-        }
-        .inline-block { display: inline-block; }
-        .hl { background: #fff3cd; padding: 0 6px; border-radius: 4px; }
-        .contact-links a { margin-right: 10px; }
-        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-        label { display: block; font-weight: 700; margin-bottom: 6px; }
-        input[type="text"], input[type="email"], textarea, select {
-            width: 100%;
-            padding: 10px;
-            border: 1px solid rgba(20, 79, 22, 0.2);
-            border-radius: 10px;
-            outline: none;
-        }
-        textarea { min-height: 110px; resize: vertical; }
-        button {
-            background: #144f16ff;
-            color: #fff;
-            border: none;
-            padding: 10px 16px;
-            border-radius: 10px;
-            font-weight: 800;
-            cursor: pointer;
-        }
-        button:hover { background: #0f3c12ff; }
-        .profile-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 12px;
-        }
-        .profile-table th, .profile-table td {
-            border: 1px solid rgba(0,0,0,0.08);
-            padding: 10px;
-            text-align: left;
-        }
-        blockquote {
-            margin: 16px 0;
-            padding: 14px 16px;
-            background: rgba(20, 79, 22, 0.05);
-            border-left: 6px solid #ffc107;
-            border-radius: 8px;
-        }
-        .preview-map {
-            width: 100%;
-            height: 240px;
-            border: 0;
-            border-radius: 12px;
-        }
-        iframe { border: 0; }
-
-        @media (max-width: 992px) {
-            .profile-grid { grid-template-columns: 1fr; }
-            .profile-wrap { padding-top: 120px; }
-            .form-row { grid-template-columns: 1fr; }
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedro Egot - Profile</title>
+  <link rel="stylesheet" href="profile.css">
 </head>
 <body>
 
-    <!-- Header (same structure as other pages) -->
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <img src="./assets/images/essu.png" alt="ESSU Logo">
-                    <div class="logo-text">
-                        <h1>Eastern Samar State University Arteche Extension Campus</h1>
-                        <span>Excellence in Education Since 2018</span>
-                    </div>
-                </div>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="academics.html">Academics</a></li>
-                        <li><a href="campus-life.html">Campus Life</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="profile.html" class="active">Profile</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </div>
-    </header>
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Pedro Egot - Personal Profile</h1>
+  </header>
 
-    <!-- Hero / Page header -->
-    <section class="page-hero">
-        <div class="container">
-            <h2>Student Profile</h2>
-            <ul class="breadcrumb">
-                <li><a href="index.html">Home</a></li>
-                <li>Profile</li>
-            </ul>
+  <!-- NAVIGATION LINKS -->
+  <nav class="nav container" aria-label="Primary navigation">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#biography">Biography</a></li>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+  </nav>
+
+  <!-- BIOGRAPHY + CURRENT SUBJECTS (stack on small screens) -->
+  <main class="container" id="home">
+
+    <section class="main-grid" aria-label="Biography and current subjects">
+
+      <!-- BIOGRAPHY (left) -->
+      <div class="bio-card" id="biography">
+        <h2 class="section-title">BIOGRAPHY</h2>
+
+        <div class="bio-top">
+          <div class="profile-pic" aria-hidden="true">
+            <img src="./assets/images/default.png" alt="Profile picture of Pedro Egot">
+          </div>
+
+          <div class="bio-meta">
+            <h3>Pedro Egot</h3>
+            <p>Age: 21</p>
+          </div>
         </div>
+
+        <div class="bio-details">
+          <div class="row">
+            <div class="label">Address</div>
+            <div>Balud, Arteche, Eastern Samar</div>
+          </div>
+          <div class="row">
+            <div class="label">Course</div>
+            <div>BSIT</div>
+          </div>
+          <div class="row">
+            <div class="label">School</div>
+            <div>Eastern Samar State University - Arteche Campus</div>
+          </div>
+        </div>
+
+        <p class="bio-bio">
+          I am a hardworking BSIT student who enjoys learning new technologies.
+          I am passionate about building reliable web applications and improving my skills through practice.
+        </p>
+      </div>
+
+      <!-- CURRENT SUBJECTS (right) -->
+      <div class="subjects-card" id="subjects">
+        <h2 class="section-title">CURRENT SUBJECTS</h2>
+
+        <div class="table-wrap" role="region" aria-label="Current subjects table">
+          <table>
+            <thead>
+              <tr>
+                <th>Course Code</th>
+                <th>Subject</th>
+                <th>Instructor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ITCP 301</td>
+                <td>Web Systems and Technologies</td>
+                <td>Ms. Cruz</td>
+              </tr>
+              <tr>
+                <td>ITCP 302</td>
+                <td>Object-Oriented Programming</td>
+                <td>Mr. Dela Peña</td>
+              </tr>
+              <tr>
+                <td>ITCP 303</td>
+                <td>Database Systems</td>
+                <td>Engr. Santos</td>
+              </tr>
+              <tr>
+                <td>ITCP 304</td>
+                <td>Networking Fundamentals</td>
+                <td>Mr. Bautista</td>
+              </tr>
+              <tr>
+                <td>ITCP 305</td>
+                <td>Human-Computer Interaction</td>
+                <td>Ms. Rivera</td>
+              </tr>
+              <tr>
+                <td>ITCP 306</td>
+                <td>Capstone Project (Part 1)</td>
+                <td>Dr. Navarro</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
     </section>
 
-    <!-- Main content -->
-    <main class="profile-wrap">
-        <div class="container">
+    <!-- CONTACT FORM -->
+    <section class="form-card" id="contact" style="margin-top:18px;">
+      <h2 class="section-title">CONTACT FORM</h2>
 
-            <section class="profile-grid" aria-label="Student profile layout">
-                <!-- Left column -->
-                <div class="profile-card">
-                    <div class="profile-head">
-                        <div class="profile-avatar" aria-hidden="true">
-                            <img src="./assets/images/default.png" alt="Student avatar placeholder">
-                        </div>
-                        <div class="profile-meta">
-                            <h1>EGOT PEDRO</h1>
-                            <div class="tag">BSIT 4A • STUDENT</div>
-                            <p class="muted"><i class="fa-solid fa-user" aria-hidden="true"></i> Age: <b>23</b> years old</p>
-                        </div>
-                    </div>
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" name="fullName" type="text" required>
+          </div>
 
-                    <h2 style="margin-bottom: 10px;">About Me</h2>
-                    <p>
-                        <mark>IM A HARD WORKING STUDENT</mark>.
-                        I’m currently studying <b>BSIT 4A</b> and I enjoy learning new technologies.
-                        <br>
-                        My goal is to become a reliable IT professional and continuously improve my skills.
-                    </p>
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" required>
+          </div>
 
-                    <blockquote>
-                        <b>Quote:</b> <i>“Consistency turns effort into results.”</i>
-                        <div class="muted" style="margin-top:8px;">
-                            — <small>Student Motto</small>
-                        </div>
-                    </blockquote>
+          <div class="field">
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" required>
+          </div>
 
-                    <h3>Interests (List)</h3>
-                    <ul>
-                        <li><i class="fa-solid fa-code"></i> Web Development</li>
-                        <li><i class="fa-solid fa-database"></i> Database & SQL</li>
-                        <li><i class="fa-solid fa-network-wired"></i> Networking</li>
-                    </ul>
-
-                    <h3>Skills (Inline + Block examples)</h3>
-                    <p>
-                        I’m interested in <span class="hl">HTML</span>, <span class="hl">CSS</span>, and
-                        <span class="hl">JavaScript</span>. I also like using
-                        <code>git</code> for version control.
-                    </p>
-                    <div class="skills" role="list">
-                        <span class="chip" role="listitem">HTML</span>
-                        <span class="chip" role="listitem">CSS</span>
-                        <span class="chip" role="listitem">JavaScript</span>
-                        <span class="chip" role="listitem">SQL</span>
-                    </div>
-                </div>
-
-                <!-- Right column -->
-                <div class="profile-card">
-                    <h2>Profile Details (Table)</h2>
-                    <table class="profile-table" aria-label="Profile details table">
-                        <thead>
-                            <tr>
-                                <th>Field</th>
-                                <th>Information</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><b>Name</b></td>
-                                <td>EGOT PEDRO</td>
-                            </tr>
-                            <tr>
-                                <td><b>Age</b></td>
-                                <td>23 years old</td>
-                            </tr>
-                            <tr>
-                                <td><b>Course</b></td>
-                                <td>BSIT 4A</td>
-                            </tr>
-                            <tr>
-                                <td><b>Status</b></td>
-                                <td>Student</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <h3 style="margin-top: 18px;">Favorite Links</h3>
-                    <ul>
-                        <li>
-                            Useful reference:
-                            <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
-                        </li>
-                        <li>
-                            Contact via email:
-                            <a href="mailto:student@example.com">student@example.com</a>
-                        </li>
-                        <li>
-                            Contact via phone:
-                            <a href="tel:+639000000000">+63 900 000 0000</a>
-                        </li>
-                    </ul>
-
-                    <h3>Message Form (Form elements)</h3>
-                    <form action="#send_profile_message" method="POST" class="contact-form">
-                        <div class="form-row">
-                            <div>
-                                <label for="fullName">Full Name</label>
-                                <input id="fullName" name="fullName" type="text" placeholder="Your name" required>
-                            </div>
-                            <div>
-                                <label for="email">Email</label>
-                                <input id="email" name="email" type="email" placeholder="you@example.com" required>
-                            </div>
-                        </div>
-
-                        <div style="margin-top: 12px;">
-                            <label for="topic">Topic</label>
-                            <select id="topic" name="topic" required>
-                                <option value="" selected disabled>Select a topic</option>
-                                <option value="projects">Projects</option>
-                                <option value="advice">Advice</option>
-                                <option value="events">Campus Events</option>
-                            </select>
-                        </div>
-
-                        <div style="margin-top: 12px;">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
-                        </div>
-
-                        <div style="margin-top: 10px;">
-                            <input id="agree" name="agree" type="checkbox" required>
-                            <label for="agree" style="display:inline-block; margin:0; font-weight:600;">I agree to be contacted back.</label>
-                        </div>
-
-                        <div style="margin-top: 14px;">
-                            <button type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
-                            <small class="muted" style="display:block; margin-top:10px;">
-                                Note: This is a basic front-end form for the HTML assignment.
-                            </small>
-                        </div>
-                    </form>
-
-                    <h3 style="margin-top: 18px;">Ordered List + Inline</h3>
-                    <ol>
-                        <li>Read the syllabus</li>
-                        <li>Practice coding daily</li>
-                        <li>Submit outputs on time</li>
-                    </ol>
-
-                    <h3 style="margin-top: 18px;">Campus Preview (iframe)</h3>
-                    <p class="muted">
-                        Embedded map preview (example embed):
-                        <span class="inline-block"><i class="fa-solid fa-location-dot"></i></span>
-                    </p>
-                    <iframe
-                        class="preview-map"
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        title="Arteche Eastern Samar campus map preview"
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3857.123456789!2d125.456789!3d12.345678!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x123456789abcdef%3A0xabcdef123456789!2sArteche%20Eastern%20Samar!5e0!3m2!1sen!2sph!4v0000000000">
-                    </iframe>
-
-                    <h3 style="margin-top: 18px;">Image (with figure-like grouping)</h3>
-                    <figure>
-                        <img src="./assets/images/4thYear2026.png" alt="Student and campus related image" style="width:100%; border-radius: 12px;">
-                        <figcaption class="muted" style="margin-top: 8px;">
-                            A campus-related image using relative paths.
-                        </figcaption>
-                    </figure>
-                </div>
-            </section>
-
-            <!-- Small extra section for block/inline formatting coverage -->
-            <section class="profile-card" style="margin-top: 28px;">
-                <h2>Quick Notes (Formatting tags)</h2>
-                <p>
-                    This page uses <b>bold</b>, <i>italic</i>, <u>underlined</u> (where appropriate),
-                    and <small>small text</small> for helper notes.
-                </p>
-                <p>
-                    Inline code example: <code><form></code> and <code><table></code>.
-                </p>
-            </section>
-
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
         </div>
-    </main>
 
-    <!-- Footer (same structure as other pages) -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-column">
-                    <h3>Eastern Samar State University AEC</h3>
-                    <p>National Highway, Sitio Core<br>Balud Arteche Eastern Samar<br>Philippines</p>
-                    <p>Phone: (123) 456-7890<br>Email: info@essu.edu</p>
-                </div>
-                <div class="footer-column">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="academics.html">Academics</a></li>
-                        <li><a href="campus-life.html">Campus Life</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                        <li><a href="profile.html">Profile</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Resources</h3>
-                    <ul>
-                        <li><a href="#login.php">Student Portal</a></li>
-                        <li><a href="#login.php">Faculty Portal</a></li>
-                        <li><a href="#">Library</a></li>
-                        <li><a href="#">Campus Directory</a></li>
-                        <li><a href="#">Careers</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h3>Connect With Us</h3>
-                    <p>Stay updated with the latest news and events from ESSU AEC by following us on social media.</p>
-                    <div class="social-links">
-                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="copyright">
-                <p>&copy; 2026 Eastern Samar State University Arteche Extension Campus. All Rights Reserved.</p>
-            </div>
+        <div class="form-actions" aria-label="Contact form buttons">
+          <button type="submit">Send</button>
+          <button class="secondary" type="reset">Clear</button>
         </div>
-    </footer>
+      </form>
+    </section>
+
+    <!-- SCHOOL LOCATION -->
+    <section class="map-card" id="location" style="margin-top:18px;">
+      <h2 class="section-title">SCHOOL LOCATION</h2>
+
+      <iframe
+        class="map-frame"
+        title="Eastern Samar State University - Arteche Campus"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3873.277286644541!2d125.3715893150824!3d12.467891642803642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aef9a2b0b7f0b1%3A0x8d9e7c6a7b2b0f7f!2sEastern%20Samar%20State%20University%20-%20Arteche%20Campus!5e0!3m2!1sen!2sph!4v0000000000000">
+      </iframe>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    © 2026 Pedro Egot | BSIT Student | Eastern Samar State University
+  </footer>
 
 </body>
 </html>

@@ -1,0 +1,328 @@
+/*
+  profile.css
+  Standalone styling for the required wireframe layout.
+*/
+
+:root{
+  --border:#000;
+  --soft-bg:#f6f7fb;
+  --card-bg:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --accent:#0a4312;
+  --accent-soft:#e6f7ea;
+  --btn:#0a4312;
+  --btn-hover:#083115;
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--soft-bg);
+  color:var(--text);
+  line-height:1.5;
+}
+
+/*
+  Shared container
+*/
+.container{
+  width:80%;
+  margin:20px auto;
+  border:2px solid var(--border);
+  padding:20px;
+  border-radius:14px;
+  background:var(--card-bg);
+}
+
+/*
+  HEADER
+*/
+.header{
+  width:100%;
+  border-bottom:2px solid var(--border);
+  background:linear-gradient(135deg, #0a4312 0%, #41e657 100%);
+  color:#fff;
+  padding:30px 0;
+  margin:0;
+  border-radius:0;
+  text-align:center;
+}
+
+.header h1{
+  margin:0;
+  font-size: clamp(1.3rem, 2.2vw, 2rem);
+  letter-spacing:0.3px;
+}
+
+/*
+  NAVIGATION LINKS
+*/
+.nav{
+  margin-top:14px;
+}
+
+.nav ul{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+}
+
+.nav a{
+  display:inline-block;
+  text-decoration:none;
+  color:var(--accent);
+  font-weight:700;
+  padding:8px 10px;
+  border-radius:10px;
+  transition: background-color 200ms ease, transform 120ms ease, color 200ms ease;
+}
+
+.nav a:hover{
+  background:var(--accent-soft);
+  transform: translateY(-2px);
+  color:#06361a;
+}
+
+/*
+  Wireframe sections
+*/
+.section-title{
+  margin:0 0 10px;
+  font-size:1.15rem;
+  font-weight:800;
+}
+
+/* BIOGRAPHY + CURRENT SUBJECTS layout */
+.main-grid{
+  margin-top:18px;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:22px;
+  align-items:start;
+}
+
+@media (max-width: 900px){
+  .main-grid{ grid-template-columns:1fr; }
+}
+
+/* BIOGRAPHY CARD */
+.bio-card{
+  border:2px solid var(--border);
+  border-radius:14px;
+  padding:18px;
+  background:#fff;
+}
+
+.bio-top{
+  display:flex;
+  gap:16px;
+  align-items:flex-start;
+}
+
+.profile-pic{
+  width:110px;
+  height:110px;
+  border-radius:50%;
+  border:2px solid var(--border);
+  overflow:hidden;
+  flex:0 0 auto;
+}
+
+.profile-pic img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.bio-meta h2{
+  margin:0;
+  font-size:1.5rem;
+}
+
+.bio-meta p{
+  margin:6px 0 0;
+  color:var(--muted);
+}
+
+.bio-details{
+  margin-top:14px;
+}
+
+.bio-details .row{
+  display:grid;
+  grid-template-columns: 110px 1fr;
+  gap:10px;
+  padding:6px 0;
+  border-bottom:1px dashed rgba(0,0,0,0.15);
+}
+
+.bio-details .row:last-child{ border-bottom:none; }
+
+.bio-details .label{
+  font-weight:800;
+}
+
+.bio-bio{
+  margin-top:12px;
+}
+
+/* CURRENT SUBJECTS CARD */
+.subjects-card{
+  border:2px solid var(--border);
+  border-radius:14px;
+  padding:18px;
+  background:#fff;
+}
+
+.table-wrap{
+  overflow:auto;
+  border-radius:12px;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:420px;
+}
+
+th, td{
+  padding:12px;
+  border:1px solid rgba(0,0,0,0.35);
+  text-align:left;
+  vertical-align:top;
+}
+
+th{
+  background:#f1f5f9;
+  font-weight:900;
+}
+
+tr:hover td{
+  background:#fafcff;
+}
+
+/*
+  CONTACT FORM
+*/
+.form-card{
+  margin-top:18px;
+  border:2px solid var(--border);
+  border-radius:14px;
+  padding:18px;
+  background:#fff;
+}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+}
+
+@media (max-width: 600px){
+  .form-grid{ grid-template-columns:1fr; }
+}
+
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+label{
+  font-weight:800;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea{
+  width:100%;
+  padding:12px 12px;
+  border:2px solid rgba(0,0,0,0.35);
+  border-radius:12px;
+  outline:none;
+  background:#fff;
+  transition:border-color 140ms ease, box-shadow 140ms ease;
+  font-size:0.98rem;
+}
+
+textarea{ min-height:120px; resize:vertical; }
+
+input:focus, textarea:focus{
+  border-color:#0a4312;
+  box-shadow:0 0 0 4px rgba(10,67,18,0.12);
+}
+
+.form-actions{
+  display:flex;
+  gap:12px;
+  margin-top:14px;
+  flex-wrap:wrap;
+}
+
+button{
+  border:2px solid var(--border);
+  background:var(--btn);
+  color:#fff;
+  border-radius:12px;
+  padding:10px 16px;
+  font-weight:900;
+  cursor:pointer;
+  transition: transform 120ms ease, background-color 200ms ease;
+}
+
+button:hover{
+  background:var(--btn-hover);
+  transform: translateY(-2px);
+}
+
+button.secondary{
+  background:#fff;
+  color:var(--accent);
+}
+
+button.secondary:hover{
+  background:var(--accent-soft);
+}
+
+/*
+  SCHOOL LOCATION
+*/
+.map-card{
+  margin-top:18px;
+  border:2px solid var(--border);
+  border-radius:14px;
+  padding:18px;
+  background:#fff;
+}
+
+.map-frame{
+  width:100%;
+  min-height:320px;
+  border:0;
+  border-radius:12px;
+}
+
+/*
+  FOOTER
+*/
+.footer{
+  margin:20px auto;
+  width:80%;
+  border:2px solid var(--border);
+  padding:20px;
+  border-radius:14px;
+  background:#fff;
+  text-align:center;
+  font-weight:700;
+}
+
+

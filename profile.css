@@ -1,0 +1,1249 @@
+/* ========================= */
+
+        /* RESET & BASE STYLES      */
+
+        /* ========================= */
+
+
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+
+
+        body {
+
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+            background: #f4f7fb;
+
+            color: #1e2a3a;
+
+            line-height: 1.6;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            flex-direction: column;
+
+        }
+
+
+
+        /* ========================= */
+
+        /* HEADER                    */
+
+        /* ========================= */
+
+
+
+        .page-header {
+
+            background: linear-gradient(135deg, #478cd1, #478cd1);
+
+            color: #ffffff;
+
+            padding: 2rem 2rem 1.5rem;
+
+            text-align: center;
+
+            border-bottom: 4px solid #e8b931;
+
+        }
+
+
+
+        .page-header h1 {
+
+            font-size: 2.4rem;
+
+            font-weight: 700;
+
+            letter-spacing: 1px;
+
+            margin-bottom: 0.3rem;
+
+        }
+
+
+
+        .page-header p {
+
+            font-size: 1.05rem;
+
+            opacity: 0.92;
+
+            max-width: 720px;
+
+            margin: 0.5rem auto 0;
+
+        }
+
+
+
+        .page-header p strong {
+
+            color: #f5d742;
+
+        }
+
+
+
+        /* ========================= */
+
+        /* MAIN BODY CONTAINER      */
+
+        /* ========================= */
+
+
+
+        .main-body {
+
+            flex: 1;
+
+            max-width: 1300px;
+
+            margin: 0 auto;
+
+            padding: 1.8rem 2rem 2rem;
+
+            width: 100%;
+
+            display: grid;
+
+            grid-template-rows: auto 1fr;
+
+            gap: 1.8rem;
+
+        }
+
+
+
+        /* ========================= */
+
+        /* TOP SECTION              */
+
+        /* ========================= */
+
+
+
+        .body-top {
+
+            background: #ffffff;
+
+            border-radius: 14px;
+
+            padding: 1.8rem 2rem;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            align-items: flex-start;
+
+            gap: 2rem 3rem;
+
+            border-left: 6px solid #1a4a6e;
+
+        }
+
+
+
+        .body-top .profile-photo {
+
+            flex: 0 0 auto;
+
+            text-align: center;
+
+        }
+
+
+
+        .body-top .profile-photo h2 {
+
+            font-size: 1.1rem;
+
+            color: #1a4a6e;
+
+            margin-bottom: 0.6rem;
+
+            font-weight: 600;
+
+        }
+
+
+
+        .body-top .profile-photo img {
+
+            border-radius: 50%;
+
+            border: 4px solid #e8b931;
+
+            display: block;
+
+            width: 160px;
+
+            height: 160px;
+
+            object-fit: cover;
+
+            background: #eef2f7;
+
+        }
+
+
+
+        .body-top .personal-info {
+
+            flex: 1;
+
+            min-width: 240px;
+
+        }
+
+
+
+        .body-top .personal-info h2 {
+
+            font-size: 1.1rem;
+
+            color: #1a4a6e;
+
+            margin-bottom: 0.8rem;
+
+            font-weight: 600;
+
+            border-bottom: 2px solid #e8b931;
+
+            padding-bottom: 0.3rem;
+
+            display: inline-block;
+
+        }
+
+
+
+        .body-top .personal-info p {
+
+            margin: 0.3rem 0;
+
+            font-size: 0.98rem;
+
+        }
+
+
+
+        .body-top .personal-info p strong {
+
+            color: #0b2a4a;
+
+            min-width: 130px;
+
+            display: inline-block;
+
+        }
+
+
+
+        /* ========================= */
+
+        /* MIDDLE SECTION           */
+
+        /* (LEFT + RIGHT columns)   */
+
+        /* ========================= */
+
+
+
+        .body-middle {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 1.8rem;
+
+        }
+
+
+
+        /* ----- LEFT COLUMN ----- */
+
+
+
+        .body-left {
+
+            background: #ffffff;
+
+            border-radius: 14px;
+
+            padding: 1.8rem 2rem;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+            border-left: 6px solid #2b7a4b;
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 1.6rem;
+
+        }
+
+
+
+        .body-left section h2 {
+
+            font-size: 1.1rem;
+
+            color: #1a4a6e;
+
+            font-weight: 600;
+
+            margin-bottom: 0.5rem;
+
+            border-bottom: 2px solid #dde5ed;
+
+            padding-bottom: 0.3rem;
+
+        }
+
+
+
+        .body-left section p {
+
+            margin: 0.4rem 0;
+
+        }
+
+
+
+        .body-left section ul,
+
+        .body-left section ol {
+
+            padding-left: 1.6rem;
+
+            margin: 0.4rem 0;
+
+        }
+
+
+
+        .body-left section ul li,
+
+        .body-left section ol li {
+
+            margin: 0.2rem 0;
+
+        }
+
+
+
+        .body-left .formatting-examples p {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 0.3rem 1.2rem;
+
+            background: #f8fafc;
+
+            padding: 0.7rem 1rem;
+
+            border-radius: 8px;
+
+            border: 1px solid #e9edf2;
+
+            margin-top: 0.2rem;
+
+        }
+
+
+
+        /* ----- RIGHT COLUMN ----- */
+
+
+
+        .body-right {
+
+            background: #ffffff;
+
+            border-radius: 14px;
+
+            padding: 1.8rem 2rem;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+            border-left: 6px solid #b13e3e;
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 1.6rem;
+
+        }
+
+
+
+        .body-right section h2 {
+
+            font-size: 1.1rem;
+
+            color: #1a4a6e;
+
+            font-weight: 600;
+
+            margin-bottom: 0.5rem;
+
+            border-bottom: 2px solid #dde5ed;
+
+            padding-bottom: 0.3rem;
+
+        }
+
+
+
+        .body-right section p {
+
+            margin: 0.4rem 0;
+
+        }
+
+
+
+        /* ---- table ---- */
+
+
+
+        .body-right .subjects-table table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            font-size: 0.92rem;
+
+            margin-top: 0.3rem;
+
+        }
+
+
+
+        .body-right .subjects-table table th {
+
+            background: #1a4a6e;
+
+            color: #fff;
+
+            padding: 0.5rem 0.6rem;
+
+            text-align: left;
+
+            font-weight: 600;
+
+        }
+
+
+
+        .body-right .subjects-table table td {
+
+            padding: 0.5rem 0.6rem;
+
+            border-bottom: 1px solid #e9edf2;
+
+        }
+
+
+
+        .body-right .subjects-table table tr:nth-child(even) td {
+
+            background: #f8fafc;
+
+        }
+
+
+
+        /* ---- links ---- */
+
+
+
+        .body-right .links-list a {
+
+            display: inline-block;
+
+            color: #1a4a6e;
+
+            text-decoration: none;
+
+            font-weight: 500;
+
+            padding: 0.15rem 0;
+
+            transition: color 0.2s;
+
+        }
+
+
+
+        .body-right .links-list a:hover {
+
+            color: #e8b931;
+
+            text-decoration: underline;
+
+        }
+
+
+
+        .body-right .links-list a::before {
+
+            content: "▸ ";
+
+            color: #e8b931;
+
+        }
+
+
+
+        /* ---- block / inline ---- */
+
+
+
+        .body-right .block-inline .demo-box {
+
+            background: #f8fafc;
+
+            border: 1px solid #e9edf2;
+
+            border-radius: 8px;
+
+            padding: 0.8rem 1rem;
+
+        }
+
+
+
+        .body-right .block-inline .demo-box .highlight-red {
+
+            color: #d32f2f;
+
+            font-weight: 600;
+
+        }
+
+
+
+        /* ---- colors ---- */
+
+
+
+        .body-right .color-demos .color-sample {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 0.6rem 1.5rem;
+
+            padding: 0.4rem 0;
+
+        }
+
+
+
+        .body-right .color-demos .color-sample span {
+
+            padding: 0.2rem 0.8rem;
+
+            border-radius: 4px;
+
+        }
+
+
+
+        .body-right .color-demos .color-sample .blue-text {
+
+            color: #1a56db;
+
+        }
+
+
+
+        .body-right .color-demos .color-sample .red-text {
+
+            color: #b91c1c;
+
+        }
+
+
+
+        .body-right .color-demos .color-sample .yellow-bg {
+
+            background: #fde047;
+
+            padding: 0.2rem 0.8rem;
+
+            border-radius: 4px;
+
+        }
+
+
+
+        /* ---- form ---- */
+
+
+
+        .body-right .contact-form form {
+
+            background: #f8fafc;
+
+            padding: 1.2rem 1.4rem;
+
+            border-radius: 10px;
+
+            border: 1px solid #e9edf2;
+
+        }
+
+
+
+        .body-right .contact-form form .form-group {
+
+            margin-bottom: 0.9rem;
+
+        }
+
+
+
+        .body-right .contact-form form label {
+
+            font-weight: 600;
+
+            font-size: 0.92rem;
+
+            color: #1e2a3a;
+
+        }
+
+
+
+        .body-right .contact-form form input[type="text"],
+
+        .body-right .contact-form form input[type="email"],
+
+        .body-right .contact-form form select,
+
+        .body-right .contact-form form textarea {
+
+            width: 100%;
+
+            padding: 0.5rem 0.7rem;
+
+            border: 1px solid #d0d7e2;
+
+            border-radius: 6px;
+
+            font-size: 0.95rem;
+
+            font-family: inherit;
+
+            background: #ffffff;
+
+            transition: border 0.2s;
+
+            margin-top: 0.2rem;
+
+        }
+
+
+
+        .body-right .contact-form form input[type="text"]:focus,
+
+        .body-right .contact-form form input[type="email"]:focus,
+
+        .body-right .contact-form form select:focus,
+
+        .body-right .contact-form form textarea:focus {
+
+            border-color: #1a4a6e;
+
+            outline: none;
+
+            box-shadow: 0 0 0 3px rgba(26, 74, 110, 0.15);
+
+        }
+
+
+
+        .body-right .contact-form form textarea {
+
+            resize: vertical;
+
+        }
+
+
+
+        .body-right .contact-form form .radio-group,
+
+        .body-right .contact-form form .checkbox-group {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 0.4rem 1.2rem;
+
+            padding-top: 0.2rem;
+
+        }
+
+
+
+        .body-right .contact-form form .radio-group label,
+
+        .body-right .contact-form form .checkbox-group label {
+
+            font-weight: 400;
+
+            font-size: 0.95rem;
+
+        }
+
+
+
+        .body-right .contact-form form .radio-group input,
+
+        .body-right .contact-form form .checkbox-group input {
+
+            margin-right: 0.3rem;
+
+        }
+
+
+
+        .body-right .contact-form form .form-actions {
+
+            display: flex;
+
+            gap: 0.8rem;
+
+            flex-wrap: wrap;
+
+            margin-top: 0.4rem;
+
+        }
+
+
+
+        .body-right .contact-form form .form-actions input {
+
+            padding: 0.5rem 1.8rem;
+
+            border: none;
+
+            border-radius: 6px;
+
+            font-weight: 600;
+
+            font-size: 0.95rem;
+
+            cursor: pointer;
+
+            transition: background 0.2s, transform 0.1s;
+
+        }
+
+
+
+        .body-right .contact-form form .form-actions input[type="submit"] {
+
+            background: #1a4a6e;
+
+            color: #fff;
+
+        }
+
+
+
+        .body-right .contact-form form .form-actions input[type="submit"]:hover {
+
+            background: #0b2a4a;
+
+        }
+
+
+
+        .body-right .contact-form form .form-actions input[type="reset"] {
+
+            background: #e9edf2;
+
+            color: #1e2a3a;
+
+        }
+
+
+
+        .body-right .contact-form form .form-actions input[type="reset"]:hover {
+
+            background: #d0d7e2;
+
+        }
+
+
+
+        /* ---- iframe ---- */
+
+
+
+        .body-right .location-iframe iframe {
+
+            width: 100%;
+
+            height: 260px;
+
+            border: 1px solid #dde5ed;
+
+            border-radius: 8px;
+
+            display: block;
+
+        }
+
+
+
+        /* ========================= */
+
+        /* FOOTER                    */
+
+        /* ========================= */
+
+
+
+        .page-footer {
+
+            background: #478cd1;
+
+            color: #cfdce8;
+
+            text-align: center;
+
+            padding: 1.2rem 2rem;
+
+            border-top: 4px solid #e8b931;
+
+            margin-top: 0.5rem;
+
+            font-size: 0.95rem;
+
+        }
+
+
+
+        .page-footer p {
+
+            max-width: 1300px;
+
+            margin: 0 auto;
+
+        }
+
+
+
+        .page-footer p span {
+
+            color: #f5d742;
+
+        }
+
+
+
+        /* ========================= */
+
+        /* RESPONSIVE               */
+
+        /* ========================= */
+
+
+
+        @media (max-width: 900px) {
+
+            .body-middle {
+
+                grid-template-columns: 1fr;
+
+                gap: 1.5rem;
+
+            }
+
+
+
+            .body-top {
+
+                flex-direction: column;
+
+                align-items: center;
+
+                text-align: center;
+
+            }
+
+
+
+            .body-top .personal-info p strong {
+
+                display: inline;
+
+                min-width: auto;
+
+            }
+
+
+
+            .body-top .personal-info h2 {
+
+                display: block;
+
+                text-align: center;
+
+            }
+
+
+
+            .page-header h1 {
+
+                font-size: 1.9rem;
+
+            }
+
+
+
+            .main-body {
+
+                padding: 1.2rem;
+
+            }
+
+
+
+            .body-left,
+
+            .body-right {
+
+                padding: 1.4rem;
+
+            }
+
+
+
+            .body-right .location-iframe iframe {
+
+                height: 200px;
+
+            }
+
+        }
+
+
+
+        @media (max-width: 480px) {
+
+            .page-header {
+
+                padding: 1.2rem 1rem;
+
+            }
+
+
+
+            .page-header h1 {
+
+                font-size: 1.5rem;
+
+            }
+
+
+
+            .page-header p {
+
+                font-size: 0.92rem;
+
+            }
+
+
+
+            .main-body {
+
+                padding: 0.8rem;
+
+            }
+
+
+
+            .body-top {
+
+                padding: 1.2rem;
+
+            }
+
+
+
+            .body-top .profile-photo img {
+
+                width: 120px;
+
+                height: 120px;
+
+            }
+
+
+
+            .body-left,
+
+            .body-right {
+
+                padding: 1rem;
+
+                border-left-width: 4px;
+
+            }
+
+
+
+            .body-right .subjects-table table {
+
+                font-size: 0.8rem;
+
+            }
+
+
+
+            .body-right .subjects-table table th,
+
+            .body-right .subjects-table table td {
+
+                padding: 0.3rem 0.4rem;
+
+            }
+
+
+
+            .body-right .contact-form form {
+
+                padding: 0.8rem;
+
+            }
+
+
+
+            .body-right .contact-form form .form-actions input {
+
+                padding: 0.4rem 1.2rem;
+
+                font-size: 0.88rem;
+
+            }
+
+
+
+            .page-footer {
+
+                font-size: 0.85rem;
+
+                padding: 0.8rem 1rem;
+
+            }
+
+        }
+
+/* ==========================================================
+   NAVIGATION
+========================================================== */
+
+.navigation{
+    max-width:1300px;
+    width:100%;
+    margin:20px auto 0;
+    background:#fff;
+    padding:18px 20px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+    text-align:center;
+}
+
+.navigation a{
+    text-decoration:none;
+    color:#1a4a6e;
+    font-weight:600;
+    margin:0 18px;
+    transition:.3s;
+}
+
+.navigation a:hover{
+    color:#e8b931;
+    text-decoration:underline;
+}
+
+/* ==========================================================
+   BIOGRAPHY IMAGE
+========================================================== */
+
+.body-left img{
+    display:block;
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid #e8b931;
+    margin:15px auto;
+}
+
+/* ==========================================================
+   CONTACT FORM (FULL WIDTH)
+========================================================== */
+
+.contact-form{
+    background:#fff;
+    margin-top:25px;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+    border-left:6px solid #1a4a6e;
+}
+
+.contact-form h2{
+    color:#1a4a6e;
+    margin-bottom:15px;
+    border-bottom:2px solid #dde5ed;
+    padding-bottom:8px;
+}
+
+.contact-form form{
+    background:#f8fafc;
+    padding:20px;
+    border-radius:10px;
+    border:1px solid #e9edf2;
+}
+
+.contact-form .form-group{
+    margin-bottom:15px;
+}
+
+.contact-form label{
+    display:block;
+    font-weight:600;
+    margin-bottom:5px;
+}
+
+.contact-form input[type=text],
+.contact-form input[type=email],
+.contact-form select,
+.contact-form textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #d0d7e2;
+    border-radius:6px;
+    font-size:15px;
+}
+
+.contact-form textarea{
+    resize:vertical;
+}
+
+.contact-form .radio-group,
+.contact-form .checkbox-group{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.contact-form .form-actions{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+}
+
+.contact-form input[type=submit]{
+    background:#1a4a6e;
+    color:#fff;
+    border:none;
+    padding:10px 25px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.contact-form input[type=submit]:hover{
+    background:#0b2a4a;
+}
+
+.contact-form input[type=reset]{
+    background:#dfe6ef;
+    border:none;
+    padding:10px 25px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* ==========================================================
+   SCHOOL LOCATION (FULL WIDTH)
+========================================================== */
+
+.location-iframe{
+    background:#fff;
+    margin-top:25px;
+    padding:30px;
+    border-radius:14px;
+    box-shadow:0 4px 12px rgba(0,0,0,.06);
+    border-left:6px solid #2b7a4b;
+}
+
+.location-iframe h2{
+    color:#1a4a6e;
+    margin-bottom:15px;
+    border-bottom:2px solid #dde5ed;
+    padding-bottom:8px;
+}
+
+.location-iframe iframe{
+    width:100%;
+    height:320px;
+    border:none;
+    border-radius:8px;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:900px){
+
+.navigation a{
+    display:block;
+    margin:10px 0;
+}
+
+.body-middle{
+    grid-template-columns:1fr;
+}
+
+.contact-form,
+.location-iframe{
+    padding:20px;
+}
+
+}
+        

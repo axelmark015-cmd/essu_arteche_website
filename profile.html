@@ -5,7 +5,493 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Student Profile | ESSU-AEC</title>
-    <link rel="stylesheet" href="profile.css" />
+<style>
+    /* ========================= */
+/* RESET & BASE STYLES      */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f5f0;
+    color: #1e2a3a;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========================= */
+/* HEADER                    */
+/* ========================= */
+
+.page-header {
+    background: linear-gradient(135deg, #0f2a1a, #1a4a2e);
+    color: #ffffff;
+    padding: 1.8rem 2rem 1.2rem;
+    text-align: center;
+    border-bottom: 4px solid #4caf50;
+}
+
+.page-header h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 0.3rem;
+}
+
+.page-header p {
+    font-size: 1.05rem;
+    opacity: 0.92;
+    max-width: 720px;
+    margin: 0.5rem auto 0;
+}
+
+.page-header p strong {
+    color: #81c784;
+}
+
+/* ========================= */
+/* NAVIGATION                */
+/* ========================= */
+
+.main-nav {
+    background: #1a3c2a;
+    padding: 0.6rem 2rem;
+    border-bottom: 2px solid #2e7d32;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem 2rem;
+    max-width: 1300px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.main-nav ul li a {
+    color: #e8f5e9;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.3rem 0;
+    transition: color 0.2s, border-bottom 0.2s;
+    border-bottom: 2px solid transparent;
+}
+
+.main-nav ul li a:hover {
+    color: #a5d6a7;
+    border-bottom-color: #66bb6a;
+}
+
+/* ========================= */
+/* MAIN BODY CONTAINER      */
+/* ========================= */
+
+.main-body {
+    flex: 1;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 1.8rem 2rem 2rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Split Container for Left and Right Sub-sections */
+.profile-split-container {
+    display: grid;
+    grid-template-columns: 1.8fr 1fr;
+    gap: 2rem;
+    width: 100%;
+}
+
+/* Full Width Component Utilities */
+.full-width {
+    width: 100%;
+}
+
+/* ========================= */
+/* LEFT COLUMN               */
+/* ========================= */
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* --- Profile Card --- */
+.profile-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1.8rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border-left: 6px solid #2e7d32;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-photo img {
+    border-radius: 50%;
+    border: 4px solid #4caf50;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    background: #eef2f7;
+    margin-bottom: 0.8rem;
+}
+
+.personal-info h2 {
+    font-size: 1.1rem;
+    color: #1a3c2a;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+    border-bottom: 2px solid #4caf50;
+    padding-bottom: 0.3rem;
+    display: inline-block;
+}
+
+.personal-info p {
+    margin: 0.3rem 0;
+    font-size: 0.98rem;
+    text-align: left;
+}
+
+.personal-info p strong {
+    color: #1a3c2a;
+    min-width: 130px;
+    display: inline-block;
+}
+
+/* --- Info Sections (biography, skills, etc.) --- */
+.info-section {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1.5rem 1.8rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border-left: 6px solid #388e3c;
+}
+
+.info-section h2 {
+    font-size: 1.1rem;
+    color: #1a3c2a;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    border-bottom: 2px solid #c8e6c9;
+    padding-bottom: 0.3rem;
+}
+
+.info-section p {
+    margin: 0.4rem 0;
+}
+
+.info-section ul,
+.info-section ol {
+    padding-left: 1.6rem;
+    margin: 0.4rem 0;
+}
+
+.info-section ul li,
+.info-section ol li {
+    margin: 0.2rem 0;
+}
+
+
+/* ========================= */
+/* RIGHT COLUMN             */
+/* ========================= */
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* --- Subjects Table --- */
+.subjects-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    margin-top: 0.3rem;
+}
+
+.subjects-table table th {
+    background: #1a3c2a;
+    color: #fff;
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+    font-weight: 600;
+}
+
+.subjects-table table td {
+    padding: 0.5rem 0.6rem;
+    border-bottom: 1px solid #c8e6c9;
+}
+
+.subjects-table table tr:nth-child(even) td {
+    background: #f1f8e9;
+}
+
+/* ========================= */
+/* FULL WIDTH ELEMENTS       */
+/* ========================= */
+
+/* --- Contact Form --- */
+.contact-form form {
+    background: #f1f8e9;
+    padding: 1.2rem 1.4rem;
+    border-radius: 10px;
+    border: 1px solid #a5d6a7;
+}
+
+.contact-form .form-group {
+    margin-bottom: 0.9rem;
+}
+
+.contact-form label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #1e2a3a;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.5rem 0.7rem;
+    border: 1px solid #a5d6a7;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    background: #ffffff;
+    transition: border 0.2s, box-shadow 0.2s;
+    margin-top: 0.2rem;
+}
+
+.contact-form input[type="text"]:focus,
+.contact-form input[type="email"]:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    border-color: #2e7d32;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.15);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form .radio-group,
+.contact-form .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    padding-top: 0.2rem;
+}
+
+.contact-form .radio-group label,
+.contact-form .checkbox-group label {
+    font-weight: 400;
+    font-size: 0.95rem;
+}
+
+.contact-form .radio-group input,
+.contact-form .checkbox-group input {
+    margin-right: 0.3rem;
+}
+
+.contact-form .form-actions {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    margin-top: 0.4rem;
+}
+
+.contact-form .form-actions input {
+    padding: 0.5rem 1.8rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.contact-form .form-actions input[type="submit"] {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.contact-form .form-actions input[type="submit"]:hover {
+    background: #1a3c2a;
+}
+
+.contact-form .form-actions input[type="reset"] {
+    background: #c8e6c9;
+    color: #1e2a3a;
+}
+
+.contact-form .form-actions input[type="reset"]:hover {
+    background: #a5d6a7;
+}
+
+/* --- Location iframe --- */
+.location-iframe iframe {
+    width: 100%;
+    height: 350px;
+    border: 1px solid #a5d6a7;
+    border-radius: 8px;
+    display: block;
+}
+
+/* ========================= */
+/* FOOTER                    */
+/* ========================= */
+
+.page-footer {
+    background: #1a3c2a;
+    color: #c8e6c9;
+    text-align: center;
+    padding: 1.2rem 2rem;
+    border-top: 4px solid #4caf50;
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+.page-footer p {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.page-footer p span {
+    color: #81c784;
+}
+
+/* ========================= */
+/* RESPONSIVE                */
+/* ========================= */
+
+@media (max-width: 900px) {
+    .profile-split-container {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .profile-card {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: left;
+    }
+
+    .profile-photo img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .personal-info p strong {
+        display: inline;
+        min-width: auto;
+    }
+
+    .personal-info h2 {
+        display: block;
+        text-align: center;
+    }
+
+    .page-header h1 {
+        font-size: 1.9rem;
+    }
+
+    .main-body {
+        padding: 1.2rem;
+    }
+
+    .info-section {
+        padding: 1.2rem 1.4rem;
+    }
+
+    .location-iframe iframe {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-header {
+        padding: 1.2rem 1rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .page-header p {
+        font-size: 0.92rem;
+    }
+
+    .main-body {
+        padding: 0.8rem;
+        gap: 1rem;
+    }
+
+    .profile-card {
+        padding: 1.2rem;
+    }
+
+    .profile-photo img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .info-section {
+        padding: 0.8rem 1rem;
+        border-left-width: 4px;
+    }
+
+    .subjects-table table {
+        font-size: 0.8rem;
+    }
+
+    .subjects-table table th,
+    .subjects-table table td {
+        padding: 0.3rem 0.4rem;
+    }
+
+    .contact-form form {
+        padding: 0.8rem;
+    }
+
+    .contact-form .form-actions input {
+        padding: 0.4rem 1.2rem;
+        font-size: 0.88rem;
+    }
+
+    .page-footer {
+        font-size: 0.85rem;
+        padding: 0.8rem 1rem;
+    }
+
+    .main-nav ul {
+        gap: 0.8rem 1.2rem;
+    }
+
+    .main-nav ul li a {
+        font-size: 0.9rem;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -51,16 +537,16 @@
                 <!-- Profile Info -->
                 <div class="profile-card">
                     <div class="profile-photo">
-                        <img src="./assets/images/default.png" alt="Student Picture" width="200" height="200" />
+                        <img src="./assets/images/assets/images/IMG_20260516_215130_358.jpg" alt="My Profile" width="200" height="200" />
                     </div>
                     <div class="personal-info">
                         <h2>Personal Information</h2>
-                        <p><strong>Full Name:</strong> Pedro San Juan</p>
-                        <p><strong>Student Number:</strong> 2024-0001</p>
+                        <p><strong>Full Name:</strong> Cris Aleneth P. Lorezo</p>
+                        <p><strong>Student Number:</strong> 23-04862</p>
                         <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
-                        <p><strong>Year Level:</strong> Second Year</p>
-                        <p><strong>Email:</strong> juandelacruz@email.com</p>
-                        <p><strong>Address:</strong> Cebu City, Philippines</p>
+                        <p><strong>Year Level:</strong> 4th Year</p>
+                        <p><strong>Email:</strong> lorezonleth@gmail.com</p>
+                        <p><strong>Address:</strong> Brgy. Gatden, Arteche E. Samar</p>
                     </div>
                 </div>
 
@@ -68,8 +554,8 @@
                 <section class="info-section">
                     <h2>Biography</h2>
                     <p>
-                        Juan Dela Cruz is currently taking Bachelor of Science in Information
-                        Technology. He enjoys learning web development, programming,
+                        Aleneth is currently taking Bachelor of Science in Information
+                        Technology. She enjoys learning web development, programming,
                         database management, and networking.
                     </p>
                 </section>

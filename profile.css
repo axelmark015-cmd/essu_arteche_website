@@ -1,0 +1,426 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:linear-gradient(135deg,#FDF6EC,#F8EDE3,#FFF8F0);
+    color:#3E2C1C;
+    line-height:1.6;
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.page-header{
+    background:linear-gradient(135deg,#6F4E37,#A97142);
+    color:#fff;
+    text-align:center;
+    padding:35px;
+    border-bottom:5px solid #F7D9A0;
+    box-shadow:0 6px 18px rgba(0,0,0,.18);
+}
+
+.page-header strong{
+    color:#FFE8B6;
+}
+
+/* ==========================================================
+   NAVIGATION
+========================================================== */
+
+.navigation{
+    background:#5C4033;
+    padding:16px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.navigation a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    padding:10px 18px;
+    border-radius:30px;
+    transition:.35s;
+}
+
+.navigation a:hover{
+    background:#FFE8B6;
+    color:#5C4033;
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(255,232,182,.35);
+}
+
+/* ==========================================================
+   MAIN CONTENT
+========================================================== */
+
+.main-container{
+    max-width:1100px;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.middle-section{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+/* ==========================================================
+   CARD DESIGN
+========================================================== */
+
+.biography,
+.subjects,
+.contact-form,
+.location{
+
+    background:rgba(255,250,245,.96);
+    backdrop-filter:blur(12px);
+
+    padding:25px;
+    border-radius:18px;
+
+    box-shadow:0 10px 30px rgba(111,78,55,.15);
+
+    transition:.35s;
+}
+
+.biography:hover,
+.subjects:hover,
+.contact-form:hover,
+.location:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 18px 35px rgba(111,78,55,.22);
+}
+
+/* ==========================================================
+   HEADINGS
+========================================================== */
+
+.biography h2,
+.subjects h2,
+.contact-form h2,
+.location h2{
+
+    color:#8B5A2B;
+    border-bottom:3px solid #D8A25E;
+    padding-bottom:8px;
+    margin-bottom:20px;
+}
+
+.biography h3{
+    color:#A97142;
+    margin:15px 0;
+}
+
+/* ==========================================================
+   PROFILE IMAGE
+========================================================== */
+
+.biography img{
+
+    display:block;
+    width:180px;
+    height:180px;
+
+    margin:20px auto;
+
+    border-radius:50%;
+    object-fit:cover;
+
+    border:5px solid #D8A25E;
+
+    transition:.4s;
+}
+
+.biography img:hover{
+
+    transform:scale(1.06);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+/* ==========================================================
+   TABLES
+========================================================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+table th{
+
+    background:#8B5A2B;
+    color:white;
+    padding:12px;
+}
+
+table td{
+
+    padding:12px;
+    border-bottom:1px solid #E5D7C7;
+}
+
+table tr:nth-child(even){
+
+    background:#FCF4EB;
+}
+
+table tr:hover{
+
+    background:#F8E6CF;
+    transition:.3s;
+}
+
+/* ==========================================================
+   LISTS
+========================================================== */
+
+.biography ul{
+    margin-left:22px;
+    margin-bottom:20px;
+}
+
+.biography li{
+    margin-bottom:8px;
+}
+
+/* ==========================================================
+   FORM
+========================================================== */
+
+form{
+
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+}
+
+.form-group label{
+
+    font-weight:600;
+    margin-bottom:6px;
+    display:block;
+}
+
+input[type=text],
+input[type=email],
+textarea,
+select{
+
+    width:100%;
+    padding:12px;
+
+    border:2px solid #D6C3AE;
+    border-radius:10px;
+
+    transition:.3s;
+    outline:none;
+
+    font-family:"Poppins",sans-serif;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+
+    border-color:#A97142;
+
+    box-shadow:0 0 10px rgba(169,113,66,.25);
+}
+
+/* ==========================================================
+   RADIO & CHECKBOX
+========================================================== */
+
+.radio-group,
+.checkbox-group{
+
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.form-actions{
+
+    display:flex;
+    gap:15px;
+}
+
+.form-actions input{
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.35s;
+}
+
+/* Submit */
+
+.form-actions input[type=submit]{
+
+    background:linear-gradient(135deg,#6F4E37,#A97142);
+
+    color:white;
+}
+
+.form-actions input[type=submit]:hover{
+
+    background:linear-gradient(135deg,#8B5A2B,#C58B55);
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(111,78,55,.30);
+}
+
+/* Reset */
+
+.form-actions input[type=reset]{
+
+    background:#DDD2C6;
+
+    color:#3E2C1C;
+}
+
+.form-actions input[type=reset]:hover{
+
+    background:#CBB7A1;
+
+    transform:translateY(-4px);
+}
+
+/* ==========================================================
+   MAP
+========================================================== */
+
+.location iframe{
+
+    width:100%;
+    height:350px;
+
+    border:none;
+
+    border-radius:15px;
+
+    transition:.35s;
+}
+
+.location iframe:hover{
+
+    box-shadow:0 12px 25px rgba(0,0,0,.18);
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.page-footer{
+
+    background:linear-gradient(135deg,#6F4E37,#A97142);
+
+    color:white;
+
+    text-align:center;
+
+    padding:22px;
+
+    border-top:5px solid #F7D9A0;
+}
+
+.page-footer span{
+
+    color:#FFE8B6;
+}
+
+/* ==========================================================
+   SKILLS
+========================================================== */
+
+.biography ul {
+    list-style: none;
+    margin: 0 0 25px;
+    padding: 0;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.biography li {
+    background: #FFF8F0;
+    color: #6F4E37;
+
+    padding: 10px 18px;
+
+    border: 2px solid #D8A25E;
+    border-radius: 25px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 3px 8px rgba(111, 78, 55, 0.10);
+}
+
+/* Hover Effect */
+
+.biography li:hover {
+    background: #6F4E37;
+    color: #FFE8B6;
+
+    border-color: #6F4E37;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 6px 15px rgba(111, 78, 55, 0.25);
+
+    cursor: default;
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:768px){
+
+    .middle-section{
+        grid-template-columns:1fr;
+    }
+
+    .navigation{
+        flex-direction:column;
+    }
+
+    .navigation a{
+        display:block;
+    }
+
+}

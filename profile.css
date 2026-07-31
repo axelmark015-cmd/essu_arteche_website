@@ -1,0 +1,406 @@
+/* ==========================================================
+   PROFILE.CSS
+   Student Profile Website
+========================================================== */
+
+/* ==========================================================
+   RESET & GLOBAL STYLES
+========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #eef5ff, #dfefff, #f5f8ff);
+    color: #263238;
+    line-height: 1.6;
+    animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================
+   HEADER
+========================================================== */
+
+.page-header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    text-align: center;
+    padding: 35px;
+    border-bottom: 5px solid #ffd54f;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.page-header strong {
+    color: #ffd54f;
+}
+
+.page-header p {
+    max-width: 850px;
+    margin: 20px auto 0;
+}
+
+/* ==========================================================
+   NAVIGATION
+========================================================== */
+
+.navigation {
+    background: #203864;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 16px;
+}
+
+.navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    background: #ffd54f;
+    color: #203864;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 213, 79, 0.35);
+}
+
+/* ==========================================================
+   MAIN LAYOUT
+========================================================== */
+
+.main-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.middle-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* ==========================================================
+   CARD DESIGN
+========================================================== */
+
+.biography,
+.subjects,
+.contact-form,
+.location {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.35s ease;
+}
+
+.biography:hover,
+.subjects:hover,
+.contact-form:hover,
+.location:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* ==========================================================
+   HEADINGS
+========================================================== */
+
+.biography h2,
+.subjects h2,
+.contact-form h2,
+.location h2 {
+    color: #1e3c72;
+    border-bottom: 3px solid #ffd54f;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.biography h3 {
+    color: #2a5298;
+    margin: 20px 0 12px;
+}
+
+.biography p {
+    margin-bottom: 10px;
+}
+
+.biography ul {
+    margin: 15px 0 25px 25px;
+}
+
+.biography li {
+    margin-bottom: 6px;
+}
+
+/* ==========================================================
+   PROFILE IMAGE
+========================================================== */
+
+.biography img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ffd54f;
+    transition: 0.4s ease;
+}
+
+.biography img:hover {
+    transform: scale(1.08) rotate(4deg);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================================
+   TABLES
+========================================================== */
+
+.biography table,
+.subjects table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.biography th,
+.subjects th {
+    background: #2a5298;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+}
+
+.biography td,
+.subjects td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.biography tr:nth-child(even),
+.subjects tr:nth-child(even) {
+    background: #f4f7ff;
+}
+
+.subjects tbody tr:hover {
+    background: #dce8ff;
+    transition: 0.3s;
+}
+
+/* ==========================================================
+   FORM
+========================================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-family: inherit;
+    border: 2px solid #d7d7d7;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #2a5298;
+    box-shadow: 0 0 12px rgba(42, 82, 152, 0.25);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.form-actions input {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.form-actions input[type="submit"] {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+}
+
+.form-actions input[type="submit"]:hover {
+    background: linear-gradient(135deg, #2a5298, #3b6fd4);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(42, 82, 152, 0.35);
+}
+
+.form-actions input[type="reset"] {
+    background: #e0e0e0;
+    color: #333333;
+}
+
+.form-actions input[type="reset"]:hover {
+    background: #c7c7c7;
+    transform: translateY(-3px);
+}
+
+/* ==========================================================
+   MAP
+========================================================== */
+
+.location iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.location iframe:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+.page-footer {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    text-align: center;
+    padding: 22px;
+    border-top: 5px solid #ffd54f;
+    margin-top: 40px;
+}
+
+.page-footer span {
+    color: #ffd54f;
+}
+
+.page-footer p {
+    margin: 5px 0;
+}
+
+/* ==========================================================
+   RESPONSIVE DESIGN
+========================================================== */
+
+@media (max-width: 768px) {
+
+    .middle-section {
+        grid-template-columns: 1fr;
+    }
+
+    .navigation {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navigation a {
+        display: block;
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions input {
+        width: 100%;
+    }
+
+    .biography img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .page-header p {
+        font-size: 15px;
+    }
+
+    .biography table,
+    .subjects table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

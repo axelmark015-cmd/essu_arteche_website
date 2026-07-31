@@ -194,103 +194,127 @@
 
         </section>
 
-        <!-- Contact Form -->
+      <!-- Contact Form -->
 
-        <section class="contact-form">
+      <section class="contact-form">
+        <h2>Contact Form</h2>
 
-            <h2>Contact Form</h2>
+        <form id="contactForm">
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter your full name"
+            />
+          </div>
 
-            <form>
+          <!-- Email Address -->
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+            />
+          </div>
 
-                <div class="form-group">
-                    <label for="fullname">Full Name</label>
-                    <input type="text" id="fullname">
-                </div>
+          <!-- Course -->
+          <div class="form-group">
+            <label for="course">Course</label>
 
-                <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email">
-                </div>
+            <select id="course" name="course">
+              <option value="">Select Course</option>
+              <option value="BSIT">BSIT</option>
+              <option value="BSEd">BSEd</option>
+              <option value="BEEd">BEEd</option>
+              <option value="BSHM">BSHM</option>
+            </select>
+          </div>
 
-                <div class="form-group">
-                    <label for="course">Course</label>
+          <!-- Gender -->
+          <div class="form-group">
+            <label>Gender</label>
 
-                    <select id="course">
-                        <option>BSIT</option>
-                        <option>BSEd</option>
-                        <option>BEEd</option>
-                        <option>BSHM</option>
-                    </select>
+            <div class="radio-group">
+              <label>
+                <input type="radio" name="gender" value="Male" />
+                Male
+              </label>
 
-                </div>
+              <label>
+                <input type="radio" name="gender" value="Female" />
+                Female
+              </label>
+            </div>
+          </div>
 
-                <div class="form-group">
+          <!-- Interests -->
+          <div class="form-group">
+            <label>Interests</label>
 
-                    <label>Gender</label>
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="interests" value="Programming" />
+                Programming
+              </label>
 
-                    <div class="radio-group">
-                        <label><input type="radio" name="gender"> Male</label>
-                        <label><input type="radio" name="gender"> Female</label>
-                    </div>
+              <label>
+                <input type="checkbox" name="interests" value="Networking" />
+                Networking
+              </label>
 
-                </div>
+              <label>
+                <input type="checkbox" name="interests" value="Multimedia" />
+                Multimedia
+              </label>
+            </div>
+          </div>
 
-                <div class="form-group">
+          <!-- Message -->
+          <div class="form-group">
+            <label for="message">Message</label>
 
-                    <label>Interests</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Enter your message"
+            ></textarea>
+          </div>
 
-                    <div class="checkbox-group">
-                        <label><input type="checkbox"> Programming</label>
-                        <label><input type="checkbox"> Networking</label>
-                        <label><input type="checkbox"> Multimedia</label>
-                    </div>
+          <!-- Form Buttons -->
+          <div class="form-actions">
+            <input type="submit" value="Submit" />
 
-                </div>
+            <input type="reset" value="Clear" />
+          </div>
+        </form>
+      </section>
 
-                <div class="form-group">
+      <!-- School Location -->
 
-                    <label for="message">Message</label>
+      <section class="location">
+        <h2>School Location</h2>
 
-                    <textarea id="message" rows="5"></textarea>
-
-                </div>
-
-                <div class="form-actions">
-
-                    <input type="submit" value="Submit">
-
-                    <input type="reset" value="Clear">
-
-                </div>
-
-            </form>
-
-        </section>
-
-        <!-- School Location -->
-
-        <section class="location">
-
-            <h2>School Location</h2>
-
-            <iframe
-                src="https://www.google.com/maps?q=Eastern+Samar+State+University+Arteche&output=embed"
-                title="ESSU Map">
-            </iframe>
-
-        </section>
-
+        <iframe
+          src="https://www.google.com/maps?q=Eastern+Samar+State+University+Arteche&output=embed"
+          title="ESSU Map"
+        >
+        </iframe>
+      </section>
     </main>
-
-    <!-- ========================================= -->
-    <!-- FOOTER -->
-    <!-- ========================================= -->
 
     <footer class="page-footer">
         <p>&copy; 2026 <span>ESSU – Arteche Extension Campus</span></p>
          <p><strong>Jade Arwyn Camposano</strong> | BSIT 4th Year</p>
     </footer>
 
+        <!-- JavaScript -->
+    <script src="script.js"></script>
 </body>
 
 </html>

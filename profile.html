@@ -1,320 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile | ESSU-AEC</title>
     <link rel="stylesheet" href="profile.css">
 </head>
-
 <body>
 
-    <!-- ========================================= -->
-    <!-- HEADER -->
-    <!-- ========================================= -->
+    <!-- ============================================================ -->
+    <!-- HEADER                                                        -->
+    <!-- ============================================================ -->
 
     <header class="page-header">
         <h1>Student Profile</h1>
-        <p>
-            This page contains the profile information of a student enrolled at
-            <strong>Eastern Samar State University – Arteche Extension Campus</strong>.
-        </p>
+        <p>Eastern Samar State University - Arteche Extension Campus</p>
     </header>
 
-    <!-- ========================================= -->
-    <!-- NAVIGATION -->
-    <!-- ========================================= -->
+    <!-- ============================================================ -->
+    <!-- MAIN BODY (top, left, right)                                  -->
+    <!-- ============================================================ -->
 
-    <nav class="navigation">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="academics.html">Academics</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+    <main class="main-body">
 
-    <!-- ========================================= -->
-    <!-- MAIN CONTENT -->
-    <!-- ========================================= -->
+        <!-- -------- TOP SECTION -------- -->
 
-    <main class="main-container">
+        <section class="body-top">
 
-        <!-- Biography and Current Subjects -->
+            <div class="profile-photo">
+                <h2>Profile Picture</h2>
+                <img
+                src="./assets/images/default.png"
+                alt="Student Picture"
+                width="200"
+                height="200">
+            </div>
 
-        <section class="middle-section">
-
-            <!-- Biography -->
-
-            <section class="biography">
-
-                <h2>Biography</h2>
-
-                <img src="./assets/images/myprofile.jpg"
-                    alt="Student Picture"
-                    width="180"
-                    height="180">
-
-                <p><strong>Full Name:</strong> Jade Arwyn Camposano</p>
-
-                <p><strong>Student Number:</strong> 23-04724</p>
-
+            <div class="personal-info">
+                <h2>Personal Information</h2>
+                <p><strong>Full Name:</strong> Pedro San Juan</p>
+                <p><strong>Student Number:</strong> 2024-0001</p>
                 <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
+                <p><strong>Year Level:</strong> Second Year</p>
+                <p><strong>Email:</strong> juandelacruz@email.com</p>
+                <p><strong>Address:</strong> Cebu City, Philippines</p>
+            </div>
 
-                <p><strong>Year Level:</strong> Fourth Year</p>
+        </section>
 
-                <p><strong>Email:</strong> jadearwyncamposano19@email.com</p>
+        <!-- -------- MIDDLE SECTION (LEFT + RIGHT) -------- -->
 
-                <p><strong>Address:</strong> Brgy. 03, San Policarpo, Eastern Samar, Philippines</p>
+        <div class="body-middle">
 
-                <br>
+            <!-- --- LEFT COLUMN --- -->
 
-                <h3>About Me</h3>
+            <section class="body-left">
 
-                <p>
-                    Jade Arwyn Camposano is currently enrolled in the Bachelor of
-                    Science in Information Technology program. She is passionate
-                    about web development, programming, networking, and database
-                    systems. She enjoys learning new technologies and improving
-                    her problem-solving skills.
-                </p>
+                <!-- Biography -->
+                <section>
+                    <h2>Biography</h2>
+                    <p>
+                        Juan Dela Cruz is currently taking Bachelor of Science in Information
+                        Technology. He enjoys learning web development, programming,
+                        database management, and networking.
+                    </p>
+                </section>
 
-                <br>
+                <!-- Text Formatting -->
+                <section class="formatting-examples">
+                    <h2>Text Formatting Examples</h2>
+                    <p>
+                        <b>Bold</b>
+                        <strong>Strong Importance</strong>
+                        <i>Italic</i>
+                        <em>Emphasized Text</em>
+                        <u>Underlined Text</u>
+                        <mark>Highlighted Text</mark>
+                        <small>Small Text</small>
+                        H<sub>2</sub>O
+                        X<sup>2</sup>
+                        <del>Deleted Text</del>
+                        <ins>Inserted Text</ins>
+                    </p>
+                </section>
 
-                <h3>Skills</h3>
+                <!-- Skills -->
+                <section>
+                    <h2>Skills</h2>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Microsoft Office</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </section>
 
-                <ul>
-                    <li>Leadership</li>
-                    <li>Critical Thinking</li>
-                    <li>Organization</li>
-                    <li>Problem Solving</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                </ul>
+                <!-- Educational Background -->
+                <section>
+                    <h2>Educational Background</h2>
+                    <ol>
+                        <li>Elementary</li>
+                        <li>Junior High School</li>
+                        <li>Senior High School</li>
+                        <li>College</li>
+                    </ol>
+                </section>
 
-                <h2>Educational Background</h2>
-
-                <table border="1" cellspacing="0" cellpadding="10">
-                    <thead>
-                        <tr>
-                            <th>Level</th>
-                            <th>School</th>
-                            <th>Address</th>
-                            <th>School Year Graduated</th>
-                        </tr>
-                    </thead>
-
-                    <tbody>
-
-                        <tr>
-                            <td>Elementary</td>
-                            <td>San Policarpo Central Elementary School</td>
-                            <td>Barangay 03, San Policarpo, Eastern Samar</td>
-                            <td>2016–2017</td>
-                        </tr>
-
-                        <tr>
-                            <td>Junior High School</td>
-                            <td>Samar National Pilot Opportunity School of Agriculture</td>
-                            <td>Barangay Baras, San Policarpo, Eastern Samar</td>
-                            <td>2020–2021</td>
-                        </tr>
-
-                        <tr>
-                            <td>Senior High School</td>
-                            <td>Samar National Pilot Opportunity School of Agriculture</td>
-                            <td>Barangay Baras, San Policarpo, Eastern Samar</td>
-                            <td>2022–2023</td>
-                        </tr>
-
-                        <tr>
-                            <td>College</td>
-                            <td>Eastern Samar State University – Arteche Campus</td>
-                            <td>Barangay Balud, Arteche, Eastern Samar</td>
-                            <td>Expected: 2026–2027</td>
-                        </tr>
-
-                    </tbody>
-                </table>
             </section>
 
-            <!-- Current Subjects -->
+            <!-- --- RIGHT COLUMN --- -->
 
-            <section class="subjects">
+            <section class="body-right">
 
-                <h2>Current Subjects</h2>
+                <!-- Useful Links -->
+                <section class="links-list">
+                    <h2>Useful Links</h2>
+                    <p>
+                        <a href="index.html">Home</a><br>
+                        <a href="about.html">About</a><br>
+                        <a href="academics.html">Academics</a><br>
+                        <a href="contact.html">Contact</a><br>
+                        <a href="https://www.google.com" target="_blank">Visit Google</a>
+                    </p>
+                </section>
 
-                <table>
+                <!-- Current Subjects (table) -->
+                <section class="subjects-table">
+                    <h2>Current Subjects</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Course Code</th>
+                                <th>Description</th>
+                                <th>Instructor</th>
+                                <th>Schedule</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>IT413 / Elective 3*</td>
+                                <td>Web Systems and Technologies</td>
+                                <td>Mr. Silla</td>
+                                <td>MW 7:30 AM</td>
+                            </tr>
+                            <tr>
+                                <td>Comp 212</td>
+                                <td>Object Oriented Programming</td>
+                                <td>Mr. Silla</td>
+                                <td>TTH 10:00 AM</td>
+                            </tr>
+                            <tr>
+                                <td>IT 314 / Elective 1*</td>
+                                <td>Advanced Database Systems</td>
+                                <td>Mr. Silla</td>
+                                <td>MWF 2:00 PM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
 
-                    <thead>
+                <!-- Block and Inline Elements -->
+                <section class="block-inline">
+                    <h2>Block and Inline Elements</h2>
+                    <div class="demo-box">
+                        <p>
+                            This paragraph is inside a <strong>DIV</strong> element.
+                            The word <span class="highlight-red">RED</span> is displayed
+                            using a SPAN element.
+                        </p>
+                    </div>
+                </section>
 
-                        <tr>
-                            <th>Course Code</th>
-                            <th>Description</th>
-                            <th>Instructor</th>
-                            <th>Schedule</th>
-                        </tr>
+                <!-- HTML Color Examples -->
+                <section class="color-demos">
+                    <h2>HTML Color Examples</h2>
+                    <div class="color-sample">
+                        <span class="blue-text">This text is blue.</span>
+                        <span class="red-text">This text is red.</span>
+                        <span class="yellow-bg">Yellow Background</span>
+                    </div>
+                </section>
 
-                    </thead>
+                <!-- Contact Form -->
+                <section class="contact-form">
+                    <h2>Contact the Student</h2>
+                    <form>
 
-                    <tbody>
+                        <div class="form-group">
+                            <label for="fullname">Full Name:</label>
+                            <input type="text" id="fullname" name="fullname">
+                        </div>
 
-                        <tr>
-                            <td>IT 413</td>
-                            <td>Web Systems and Technologies</td>
-                            <td>Mr. A. Morallos</td>
-                            <td>TTH 10:30–12:30</td>
-                        </tr>
+                        <div class="form-group">
+                            <label for="email">Email Address:</label>
+                            <input type="email" id="email" name="email">
+                        </div>
 
-                        <tr>
-                            <td>IT 411</td>
-                            <td>Capstone Project</td>
-                            <td>Mr. E. Borata</td>
-                            <td>TTH 7:30–10:30</td>
-                        </tr>
+                        <div class="form-group">
+                            <label for="course">Course:</label>
+                            <select id="course" name="course">
+                                <option>BSIT</option>
+                                <option>BSEd</option>
+                                <option>BEEd</option>
+                                <option>BSHM</option>
+                            </select>
+                        </div>
 
-                        <tr>
-                            <td>Elective 3</td>
-                            <td>Data Visualization</td>
-                            <td>Mr. F. Amoyan</td>
-                            <td>MW 7:30–12:30</td>
-                        </tr>
+                        <div class="form-group">
+                            <label>Gender</label>
+                            <div class="radio-group">
+                                <label><input type="radio" name="gender" value="male"> Male</label>
+                                <label><input type="radio" name="gender" value="female"> Female</label>
+                            </div>
+                        </div>
 
-                        <tr>
-                            <td>IT 412</td>
-                            <td>Special Topics in IT</td>
-                            <td>Mr. E. Borata</td>
-                            <td>MW 3:30–5:00</td>
-                        </tr>
+                        <div class="form-group">
+                            <label>Interests</label>
+                            <div class="checkbox-group">
+                                <label><input type="checkbox" name="interests" value="programming"> Programming</label>
+                                <label><input type="checkbox" name="interests" value="networking"> Networking</label>
+                                <label><input type="checkbox" name="interests" value="multimedia"> Multimedia</label>
+                            </div>
+                        </div>
 
-                    </tbody>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"></textarea>
+                        </div>
 
-                </table>
+                        <div class="form-actions">
+                            <input type="submit" value="Submit">
+                            <input type="reset" value="Clear">
+                        </div>
 
+                    </form>
+                </section>
+
+                <!-- School Location (iframe) -->
+                <section class="location-iframe">
+                    <h2>School Location</h2>
+                    <iframe
+                    src="https://www.google.com"
+                    width="600"
+                    height="300"
+                    title="School Location Map">
+                </iframe>
             </section>
 
         </section>
 
-      <!-- Contact Form -->
+    </div>
 
-      <section class="contact-form">
-        <h2>Contact Form</h2>
+</main>
 
-        <form id="contactForm">
-          <!-- Full Name -->
-          <div class="form-group">
-            <label for="fullname">Full Name</label>
-            <input
-              type="text"
-              id="fullname"
-              name="fullname"
-              placeholder="Enter your full name"
-            />
-          </div>
+<!-- ============================================================ -->
+<!-- FOOTER                                                        -->
+<!-- ============================================================ -->
 
-          <!-- Email Address -->
-          <div class="form-group">
-            <label for="email">Email Address</label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="Enter your email address"
-            />
-          </div>
+<footer class="page-footer">
+    <p>&copy; 2026 <span>ESSU – Arteche</span></p>
+</footer>
 
-          <!-- Course -->
-          <div class="form-group">
-            <label for="course">Course</label>
-
-            <select id="course" name="course">
-              <option value="">Select Course</option>
-              <option value="BSIT">BSIT</option>
-              <option value="BSEd">BSEd</option>
-              <option value="BEEd">BEEd</option>
-              <option value="BSHM">BSHM</option>
-            </select>
-          </div>
-
-          <!-- Gender -->
-          <div class="form-group">
-            <label>Gender</label>
-
-            <div class="radio-group">
-              <label>
-                <input type="radio" name="gender" value="Male" />
-                Male
-              </label>
-
-              <label>
-                <input type="radio" name="gender" value="Female" />
-                Female
-              </label>
-            </div>
-          </div>
-
-          <!-- Interests -->
-          <div class="form-group">
-            <label>Interests</label>
-
-            <div class="checkbox-group">
-              <label>
-                <input type="checkbox" name="interests" value="Programming" />
-                Programming
-              </label>
-
-              <label>
-                <input type="checkbox" name="interests" value="Networking" />
-                Networking
-              </label>
-
-              <label>
-                <input type="checkbox" name="interests" value="Multimedia" />
-                Multimedia
-              </label>
-            </div>
-          </div>
-
-          <!-- Message -->
-          <div class="form-group">
-            <label for="message">Message</label>
-
-            <textarea
-              id="message"
-              name="message"
-              rows="5"
-              placeholder="Enter your message"
-            ></textarea>
-          </div>
-
-          <!-- Form Buttons -->
-          <div class="form-actions">
-            <input type="submit" value="Submit" />
-
-            <input type="reset" value="Clear" />
-          </div>
-        </form>
-      </section>
-
-      <!-- School Location -->
-
-      <section class="location">
-        <h2>School Location</h2>
-
-        <iframe
-          src="https://www.google.com/maps?q=Eastern+Samar+State+University+Arteche&output=embed"
-          title="ESSU Map"
-        >
-        </iframe>
-      </section>
-    </main>
-
-    <footer class="page-footer">
-        <p>&copy; 2026 <span>ESSU – Arteche Extension Campus</span></p>
-         <p><strong>Jade Arwyn Camposano</strong> | BSIT 4th Year</p>
-    </footer>
-
-        <!-- JavaScript -->
-    <script src="script.js"></script>
 </body>
-
 </html>

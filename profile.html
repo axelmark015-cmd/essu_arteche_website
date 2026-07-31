@@ -25,19 +25,19 @@
     <!-- PROFILE CARD -->
     <section class="profile-card">
         <div class="profile-image">
-            <img src="./assets/images/irene.jpg"
-                 alt="Student Picture">
+            <img src="https://ui-avatars.com/api/?name=Egot+Pedro&background=8B0000&color=fff&size=300"
+                 alt="Egot Pedro">
         </div>
         <div class="profile-details">
             <h2>Personal Information</h2>
             <table>
                 <tr>
                     <th>Full Name</th>
-                    <td>Arayan Irene Marie</td>
+                    <td>Egot Pedro</td>
                 </tr>
                 <tr>
                     <th>Student Number</th>
-                    <td>23-05081</td>
+                    <td>22-03203</td>
                 </tr>
                 <tr>
                     <th>Program</th>
@@ -49,11 +49,11 @@
                 </tr>
                 <tr>
                     <th>Email</th>
-                    <td>arayanirene@gmail.com</td>
+                    <td>pedroegot27@gmail.com</td>
                 </tr>
                 <tr>
                     <th>Address</th>
-                    <td>Brgy. Beri, Arteche, Eastern Samar</td>
+                    <td>Brgy. Rawis, Arteche, Eastern Samar</td>
                 </tr>
             </table>
         </div>
@@ -65,14 +65,14 @@
             <section class="card">
                 <h2>Biography</h2>
                 <p>
-                    Irene Marie Arayan is a fourth-year Bachelor of Science in
+                    Egot Pedro is a fourth-year Bachelor of Science in
                     Information Technology student at Eastern Samar State University –
-                    Arteche Extension Campus. She is passionate about web development,
+                    Arteche Extension Campus. He is passionate about web development,
                     programming, database management, networking, and creating innovative
                     technology solutions that can help the community.
                 </p>
             </section>
- <!-- SKILLS -->
+            <!-- SKILLS -->
             <section class="card">
                 <h2>Skills</h2>
                 <ul>
@@ -141,17 +141,19 @@
     <!-- CONTACT FORM -->
     <section class="contact-card">
         <h2>Contact the Student</h2>
-        <form>
+        <form id="contactForm" onsubmit="return handleFormSubmit(event)">
             <label>Full Name</label>
             <input
                 type="text"
-                placeholder="Enter your full name">
+                id="fullName"
+                placeholder="Enter your full name" required>
             <label>Email Address</label>
             <input
                 type="email"
-                placeholder="Enter your email">
+                id="email"
+                placeholder="Enter your email" required>
             <label>Course</label>
-            <select>
+            <select id="course">
                 <option>BSIT</option>
                 <option>BSEd</option>
                 <option>BEEd</option>
@@ -159,19 +161,20 @@
             </select>
             <label>Gender</label>
             <div class="radio-group">
-                <label><input type="radio" name="gender"> Male</label>
-                <label><input type="radio" name="gender"> Female</label>
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
             </div>
             <label>Interests</label>
             <div class="checkbox-group">
-                <label><input type="checkbox"> Programming</label>
-                <label><input type="checkbox"> Networking</label>
-                <label><input type="checkbox"> Multimedia</label>
+                <label><input type="checkbox" id="interest1" value="Programming"> Programming</label>
+                <label><input type="checkbox" id="interest2" value="Networking"> Networking</label>
+                <label><input type="checkbox" id="interest3" value="Multimedia"> Multimedia</label>
             </div>
             <label>Message</label>
             <textarea
+                id="message"
                 rows="5"
-                placeholder="Write your message here"></textarea>
+                placeholder="Write your message here" required></textarea>
             <button type="submit">
                 Submit
             </button>
@@ -189,8 +192,63 @@
     <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Eastern Samar State University - Arteche Extension Campus</p>
-        <p>Created by Irene Marie Arayan</p>
+        <p>Created by Egot Pedro</p>
     </footer>
 </div>
+
+<script>
+function handleFormSubmit(event) {
+    event.preventDefault();
+
+    // Get form values
+    var fullName = document.getElementById('fullName').value;
+    var email = document.getElementById('email').value;
+    var course = document.getElementById('course').value;
+
+    // Get selected gender
+    var gender = '';
+    var genderRadios = document.getElementsByName('gender');
+    for (var i = 0; i < genderRadios.length; i++) {
+        if (genderRadios[i].checked) {
+            gender = genderRadios[i].value;
+            break;
+        }
+    }
+    if (gender === '') {
+        alert('Please select your gender.');
+        return false;
+    }
+
+    // Get selected interests
+    var interests = [];
+    if (document.getElementById('interest1').checked) interests.push('Programming');
+    if (document.getElementById('interest2').checked) interests.push('Networking');
+    if (document.getElementById('interest3').checked) interests.push('Multimedia');
+    if (interests.length === 0) {
+        alert('Please select at least one interest.');
+        return false;
+    }
+
+    var message = document.getElementById('message').value;
+
+    // Build the summary message
+    var summary = 'Form Submitted Successfully!\n\n';
+    summary += 'Full Name: ' + fullName + '\n';
+    summary += 'Email: ' + email + '\n';
+    summary += 'Course: ' + course + '\n';
+    summary += 'Gender: ' + gender + '\n';
+    summary += 'Interests: ' + interests.join(', ') + '\n';
+    summary += 'Message: ' + message;
+
+    // Show the alert
+    alert(summary);
+
+    // Reset the form
+    document.getElementById('contactForm').reset();
+
+    return false;
+}
+</script>
 </body>
 </html>
+

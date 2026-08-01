@@ -136,7 +136,7 @@
 
 
 
-        .body-top {
+        /*.body-top {
 
             background: #ffffff;
 
@@ -154,9 +154,9 @@
 
             gap: 2rem 3rem;
 
-            border-left: 6px solid #1a4a6e;
+            border-left: 6px solid #3e6288;
 
-        }
+        }*/
 
 
 
@@ -174,7 +174,7 @@
 
             font-size: 1.1rem;
 
-            color: #1a4a6e;
+            color: #769fbe;
 
             margin-bottom: 0.6rem;
 
@@ -218,7 +218,7 @@
 
             font-size: 1.1rem;
 
-            color: #1a4a6e;
+            color: #1a6e5c;
 
             margin-bottom: 0.8rem;
 
@@ -246,7 +246,7 @@
 
         .body-top .personal-info p strong {
 
-            color: #0b2a4a;
+            color: #0b4a28;
 
             min-width: 130px;
 
@@ -512,7 +512,7 @@
 
         .body-right .links-list a::before {
 
-            content: "▸ ";
+             /*  content: "▸ "; */
 
             color: #e8b931;
 
@@ -522,7 +522,7 @@
 
         /* ---- block / inline ---- */
 
-
+/*
 
         .body-right .block-inline .demo-box {
 
@@ -540,17 +540,17 @@
 
         .body-right .block-inline .demo-box .highlight-red {
 
-            color: #d32f2f;
+            color: #50d32f;
 
             font-weight: 600;
 
         }
 
-
+*/
 
         /* ---- colors ---- */
 
-
+ /*
 
         .body-right .color-demos .color-sample {
 
@@ -603,7 +603,7 @@
         }
 
 
-
+*/
         /* ---- form ---- */
 
 

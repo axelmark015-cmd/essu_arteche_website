@@ -25,7 +25,8 @@
     <!-- PROFILE CARD -->
     <section class="profile-card">
         <div class="profile-image">
-            <img src="./assets/images/irene.jpg"
+
+            <img src="./assets/Realize.png"
                  alt="Student Picture">
         </div>
         <div class="profile-details">
@@ -33,11 +34,15 @@
             <table>
                 <tr>
                     <th>Full Name</th>
-                    <td>Arayan Irene Marie</td>
+
+                    <td>Villanueva Realiza P.</td>
+
                 </tr>
                 <tr>
                     <th>Student Number</th>
-                    <td>23-05081</td>
+
+                    <td>23-05187</td>
+
                 </tr>
                 <tr>
                     <th>Program</th>
@@ -49,11 +54,15 @@
                 </tr>
                 <tr>
                     <th>Email</th>
-                    <td>arayanirene@gmail.com</td>
+
+                    <td>v37152527@gmail.com</td>
+
                 </tr>
                 <tr>
                     <th>Address</th>
-                    <td>Brgy. Beri, Arteche, Eastern Samar</td>
+
+                    <td>Brgy. Concepcion, Arteche, Eastern Samar</td>
+
                 </tr>
             </table>
         </div>
@@ -65,11 +74,10 @@
             <section class="card">
                 <h2>Biography</h2>
                 <p>
-                    Irene Marie Arayan is a fourth-year Bachelor of Science in
-                    Information Technology student at Eastern Samar State University –
-                    Arteche Extension Campus. She is passionate about web development,
-                    programming, database management, networking, and creating innovative
-                    technology solutions that can help the community.
+                    My name is Realiza P. Villanueva, and I am currently a fourth-year BSIT student at Eastern Samar State University – Arteche Extension Campus.
+                     I enjoy watching Chinese dramas, listening to music, and playing the piano during my free time. 
+                     I value honesty, respect, and perseverance, and I always try to learn from every experience as I work toward achieving my goals.
+
                 </p>
             </section>
  <!-- SKILLS -->
@@ -119,63 +127,92 @@
                         <th>Description</th>
                     </tr>
                     <tr>
-                        <td>IT413</td>
-                        <td>Web Systems and Technologies</td>
-                    </tr>
-                    <tr>
-                        <td>IT411</td>
+                        <td>F217</td>
                         <td>Capstone Project and Research 2</td>
                     </tr>
                     <tr>
-                        <td>IT414</td>
-                        <td>Data Visualization</td>
+                        <td>F218</td>
+                        <td>Capstone Project and Research 2</td>
                     </tr>
                     <tr>
-                        <td>IT412</td>
+                        <td>F221</td>
+                        <td>IT Elective 3</td>
+                    </tr>
+                    <tr>
+                        <td>F220</td>
+                        <td>IT Elective 3</td>
+                    </tr>
+                    <tr>
+                        <td>F223</td>
+                        <td>IT Elective 4</td>
+                    </tr>
+                    <tr>
+                        <td>F222</td>
+                        <td>IT Elective 4</td>
+                    </tr>
+                    <tr>
+                        <td>F219</td>
                         <td>Special Topics in Information Technology</td>
                     </tr>
                 </table>
             </section>  
         </div>
     </div>
-    <!-- CONTACT FORM -->
-    <section class="contact-card">
-        <h2>Contact the Student</h2>
-        <form>
-            <label>Full Name</label>
-            <input
-                type="text"
-                placeholder="Enter your full name">
-            <label>Email Address</label>
-            <input
-                type="email"
-                placeholder="Enter your email">
-            <label>Course</label>
-            <select>
-                <option>BSIT</option>
-                <option>BSEd</option>
-                <option>BEEd</option>
-                <option>BSHM</option>
-            </select>
-            <label>Gender</label>
-            <div class="radio-group">
-                <label><input type="radio" name="gender"> Male</label>
-                <label><input type="radio" name="gender"> Female</label>
-            </div>
-            <label>Interests</label>
-            <div class="checkbox-group">
-                <label><input type="checkbox"> Programming</label>
-                <label><input type="checkbox"> Networking</label>
-                <label><input type="checkbox"> Multimedia</label>
-            </div>
-            <label>Message</label>
-            <textarea
-                rows="5"
-                placeholder="Write your message here"></textarea>
-            <button type="submit">
-                Submit
-            </button>
-        </form>
+
+   <!-- CONTACT FORM -->
+<section class="contact-card">
+
+    <h2>Contact the Student</h2>
+
+    <form id="contactForm">
+
+        <label>Full Name</label>
+        <input
+            type="text"
+            id="fullname"
+            placeholder="Enter your full name"
+            required>
+
+        <label>Email Address</label>
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter your email"
+            required>
+
+        <label>Course</label>
+        <select id="course">
+            <option>BSIT</option>
+            <option>BSEd</option>
+            <option>BEEd</option>
+            <option>BSHM</option>
+        </select>
+
+        <label>Gender</label>
+        <div class="radio-group">
+            <label><input type="radio" name="gender" value="Male"> Male</label>
+            <label><input type="radio" name="gender" value="Female"> Female</label>
+        </div>
+
+        <label>Interests</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="interest" value="Programming"> Programming</label>
+            <label><input type="checkbox" name="interest" value="Networking"> Networking</label>
+            <label><input type="checkbox" name="interest" value="Multimedia"> Multimedia</label>
+        </div>
+
+        <label>Message</label>
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Write your message here"></textarea>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
     </section>
     <!-- SCHOOL LOCATION -->
     <section class="location">
@@ -189,8 +226,13 @@
     <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Eastern Samar State University - Arteche Extension Campus</p>
-        <p>Created by Irene Marie Arayan</p>
+
+        <p>Created by Villanueva Realiza Picardal</p>
+
     </footer>
 </div>
+<script src="profile.js"></script>
+
 </body>
+
 </html>

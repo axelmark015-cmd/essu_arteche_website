@@ -1,377 +1,309 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile | ESSU-AEC</title>
+    <link rel="stylesheet" href="profile.css">
 </head>
-
 <body>
 
-    <!-- ========================= -->
+<div class="container">
+
     <!-- HEADER -->
-    <!-- ========================= -->
+    <header>
+        <h1>Student Profile</h1>
+        <p>Eastern Samar State University - Arteche Extension Campus</p>
+    </header>
 
-    <h1>Student Profile</h1>
+    <!-- NAVIGATION -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 
-    <p>
-        This page contains the profile information of a student enrolled at
-        <strong>Eastern Samar State University - Arteche Extension Campus</strong>.
-    </p>
+    <!-- PROFILE CARD -->
+    <section class="profile-card">
+        <div class="profile-image">
+            <img src="./assets/images/mark.jpg" alt="Student Picture">
+        </div>
 
-    <hr>
+        <div class="profile-details">
+            <h2>Personal Information</h2>
 
-    <!-- ========================= -->
-    <!-- PROFILE PHOTO -->
-    <!-- ========================= -->
+            <table>
+                <tr>
+                    <th>Full Name</th>
+                    <td>MOSLARES MARK FRANCIS M.</td>
+                </tr>
 
-    <h2>Profile Picture</h2>
+                <tr>
+                    <th>Student Number</th>
+                    <td>23-04782</td>
+                </tr>
 
-    <img src="./assets/images/c0640260-83ab-4b58-950f-2bd547b8359d.jpg"
-         alt="Student Picture"
-         width="200"
-         height="200">
+                <tr>
+                    <th>Program</th>
+                    <td>Bachelor of Science in Information Technology</td>
+                </tr>
 
-    <hr>
+                <tr>
+                    <th>Year Level</th>
+                    <td>Fourth Year</td>
+                </tr>
 
-    <!-- ========================= -->
-    <!-- PERSONAL INFORMATION -->
-    <!-- ========================= -->
+                <tr>
+                    <th>Email</th>
+                    <td>markfrancismoslares123@gmail.com</td>
+                </tr>
 
-    <h2>Personal Information</h2>
+                <tr>
+                    <th>Address</th>
+                    <td>Brgy. Macarthur, Arteche, Eastern Samar</td>
+                </tr>
 
-    <p><strong>Full Name:</strong> Mark Francis Moslares</p>
+            </table>
+        </div>
+    </section>
 
-    <p><strong>Student Number:</strong> 23-04782</p>
+    <!-- CONTENT START -->
+    <div class="content">
 
-    <p><strong>Program:</strong> Bachelor of Science in Information Technology</p>
+        <div class="left-column">
 
-    <p><strong>Year Level:</strong> 4th Year</p>
+            <!-- BIOGRAPHY CARD -->
+            <section class="card">
+                <h2>Biography</h2>
 
-    <p><strong>Email:</strong> markfrancismoslares@gmail.com</p>
+                <p>
+                    Moslares Mark Francis is a fourth-year Bachelor of Science in
+                    Information Technology student at Eastern Samar State University –
+                    Arteche Extension Campus. He is passionate about web development,
+                    programming, database management, networking, and creating
+                    innovative technology solutions that can help the community.
+                </p>
 
-    <p><strong>Address:</strong> Macarthur Arteche</p>
+            </section>
 
-    <hr>
+            <!-- SKILLS -->
+            <section class="card">
+                <h2>Skills</h2>
 
-    <!-- ========================= -->
-    <!-- TEXT FORMATTING -->
-    <!-- ========================= -->
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Microsoft Office</li>
+                    <li>Problem Solving</li>
+                    <li>Networking</li>
+                </ul>
 
-    <h2>Text Formatting Examples</h2>
+            </section>
 
-    <p>
-        <b>Bold</b><br>
-        <strong>Strong Importance</strong><br>
-        <i>Italic</i><br>
-        <em>Emphasized Text</em><br>
-        <u>Underlined Text</u><br>
-        <mark>Highlighted Text</mark><br>
-        <small>Small Text</small><br>
-        H<sub>2</sub>O<br>
-        X<sup>2</sup><br>
-        <del>Deleted Text</del><br>
-        <ins>Inserted Text</ins>
-    </p>
+            <!-- EDUCATIONAL BACKGROUND -->
+            <section class="card">
+                <h2>Educational Background</h2>
 
-    <hr>
+                <ol>
+                    <li>Macarthur Elementary</li>
+                    <li>Concepcion National High School(Junior High School)</li>
+                    <li>Oras National High School(JuniorSenior High School)</li>
+                    <li>ESSU-Arteche(College)</li>
+                </ol>
 
-    <!-- ========================= -->
-    <!-- BIOGRAPHY -->
-    <!-- ========================= -->
+            </section>
 
-    <h2>Biography</h2>
+        </div>
 
-    <p>
-        Mark Francis Moslares is currently taking Bachelor of Science in Information
-        Technology. He enjoys learning web development, programming,
-        database management, and networking.
-    </p>
+        <!-- RIGHT COLUMN -->
+        <div class="right-column">
 
-    <hr>
+            <!-- USEFUL LINKS -->
+            <section class="card">
 
-    <!-- ========================= -->
-    <!-- LISTS -->
-    <!-- ========================= -->
+                <h2>Useful Links</h2>
 
-    <h2>Skills</h2>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="contact.html">Contact</a></li>
 
-    <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Microsoft Office</li>
-        <li>Problem Solving</li>
-    </ul>
+                    <li>
+                        <a href="https://www.google.com" target="_blank">
+                            Visit Google
+                        </a>
+                    </li>
 
-    <h2>Educational Background</h2>
+                </ul>
 
-    <ol>
-        <li>Elementary</li>
-        <li>Junior High School</li>
-        <li>Senior High School</li>
-        <li>College</li>
-    </ol>
+            </section>
 
-    <hr>
+            <!-- CURRENT SUBJECTS -->
+            <section class="card">
 
-    <!-- ========================= -->
-    <!-- LINKS -->
-    <!-- ========================= -->
+                <h2>Current Subjects</h2>
 
-    <h2>Useful Links</h2>
+                <table class="subject-table">
 
-    <p>
-        <a href="index.html">Home</a><br>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Description</th>
+                    </tr>
 
-        <a href="about.html">About</a><br>
+                    <tr>
+                        <td>IT413</td>
+                        <td>Web Systems and Technologies</td>
+                    </tr>
 
-        <a href="academics.html">Academics</a><br>
+                    <tr>
+                        <td>IT411</td>
+                        <td>Capstone Project and Research 2</td>
+                    </tr>
 
-        <a href="contact.html">Contact</a><br>
+                    <tr>
+                        <td>IT414</td>
+                        <td>Data Visualization</td>
+                    </tr>
 
-        <a href="https://www.google.com" target="_blank">
-            Visit Google
-        </a>
-    </p>
+                    <tr>
+                        <td>IT412</td>
+                        <td>Special Topics in Information Technology</td>
+                    </tr>
 
-    <hr>
+                </table>
 
-    <!-- ========================= -->
-    <!-- TABLE -->
-    <!-- ========================= -->
+            </section>
 
-    <h2>Current Subjects</h2>
-
-    <table border="1" cellpadding="10">
-
-        <tr>
-            <th>Course Code</th>
-            <th>Description</th>
-            <th>Instructor</th>
-            <th>Schedule</th>
-        </tr>
-
-        <tr>
-            <td>IT413 / Elective 3*</td>
-            <td>Web Systems and Technologies</td>
-            <td>Mr. Silla</td>
-            <td>MW 7:30 AM</td>
-        </tr>
-
-        <tr>
-            <td>Comp 212</td>
-            <td>Object Oriented Programming</td>
-            <td>Mr. Silla</td>
-            <td>TTH 10:00 AM</td>
-        </tr>
-
-        <tr>
-            <td>IT 314 / Elective 1*</td>
-            <td>Advanced Database Systems</td>
-            <td>Mr. Silla</td>
-            <td>MWF 2:00 PM</td>
-        </tr>
-
-    </table>
-
-    <hr>
-
-    <!-- ========================= -->
-    <!-- BLOCK AND INLINE ELEMENTS -->
-    <!-- ========================= -->
-
-    <h2>Block and Inline Elements</h2>
-
-    <div>
-
-        <p>
-            This paragraph is inside a
-            <span>DIV</span> element.
-
-            The word
-            <span style="color:red;">
-                RED
-            </span>
-
-            is displayed using a SPAN element.
-        </p>
+        </div>
 
     </div>
 
-    <hr>
+    <!-- CONTACT FORM -->
+    <section class="contact-card">
 
-    <!-- ========================= -->
-    <!-- COLORS -->
-    <!-- ========================= -->
+        <h2>Contact the Student</h2>
 
-    <h2>HTML Color Examples</h2>
+        <form id="contactForm">
 
-    <p style="color:blue;">
-        This text is blue.
-    </p>
-
-    <p style="color:red;">
-        This text is red.
-    </p>
-
-    <p style="background-color:yellow;">
-        Yellow Background
-    </p>
-
-    <hr>
-
-    <!-- ========================= -->
-    <!-- FORM -->
-    <!-- ========================= -->
-
-    <h2>Contact the Student</h2>
-
-    <form>
-
-        <p>
-
-            <label for="fullname">
-                Full Name:
-            </label>
-
-            <br>
-
+            <label for="fullname">Full Name</label>
             <input
                 type="text"
                 id="fullname"
-                name="fullname">
+                placeholder="Enter your full name"
+                required>
 
-        </p>
-
-        <p>
-
-            <label for="email">
-                Email Address:
-            </label>
-
-            <br>
-
+            <label for="email">Email Address</label>
             <input
                 type="email"
                 id="email"
-                name="email">
+                placeholder="Enter your email"
+                required>
 
-        </p>
-
-        <p>
-
-            <label for="course">
-                Course:
-            </label>
-
-            <br>
-
-            <select id="course">
-
-                <option>BSIT</option>
-                <option>BSEd</option>
-                <option>BEEd</option>
-                <option>BSHM</option>
-
+            <label for="course">Course</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option value="BSIT">BSIT</option>
+                <option value="BSEd">BSEd</option>
+                <option value="BEEd">BEEd</option>
+                <option value="BSHM">BSHM</option>
             </select>
 
-        </p>
+            <label>Gender</label>
 
-        <p>
+            <div class="radio-group">
 
-            Gender
+                <label>
+                    <input
+                        type="radio"
+                        name="gender"
+                        value="Male"
+                        required>
+                    Male
+                </label>
 
-            <br>
+                <label>
+                    <input
+                        type="radio"
+                        name="gender"
+                        value="Female">
+                    Female
+                </label>
 
-            <input
-                type="radio"
-                name="gender">
+            </div>
 
-            Male
+            <label>Interests</label>
 
-            <br>
+            <div class="checkbox-group">
 
-            <input
-                type="radio"
-                name="gender">
+                <label>
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Programming">
+                    Programming
+                </label>
 
-            Female
+                <label>
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Networking">
+                    Networking
+                </label>
 
-        </p>
+                <label>
+                    <input
+                        type="checkbox"
+                        name="interest"
+                        value="Multimedia">
+                    Multimedia
+                </label>
 
-        <p>
+            </div>
 
-            Interests
-
-            <br>
-
-            <input type="checkbox">
-
-            Programming
-
-            <br>
-
-            <input type="checkbox">
-
-            Networking
-
-            <br>
-
-            <input type="checkbox">
-
-            Multimedia
-
-        </p>
-
-        <p>
-
-            <label for="message">
-                Message
-            </label>
-
-            <br>
+            <label for="message">Message</label>
 
             <textarea
                 id="message"
                 rows="5"
-                cols="40"></textarea>
+                placeholder="Write your message here"
+                required></textarea>
 
-        </p>
+            <button type="submit">
+                Submit
+            </button>
 
-        <input type="submit" value="Submit">
+        </form>
 
-        <input type="reset" value="Clear">
+    </section>
 
-    </form>
+    <!-- SCHOOL LOCATION -->
+    <section class="location">
 
-    <hr>
+        <h2>School Location</h2>
 
-    <!-- ========================= -->
-    <!-- IFRAME -->
-    <!-- ========================= -->
+        <iframe
+            src="https://www.google.com/maps?q=Eastern+Samar+State+University+Arteche&output=embed"
+            allowfullscreen
+            loading="lazy">
+        </iframe>
 
-    <h2>School Location</h2>
+    </section>
 
-    <iframe
-        src="https://www.google.com"
-        width="600"
-        height="300">
-    </iframe>
-
-    <hr>
-
-    <!-- ========================= -->
     <!-- FOOTER -->
-    <!-- ========================= -->
+    <footer>
+        <p>&copy; 2026 Eastern Samar State University - Arteche Extension Campus</p>
+        
+    </footer>
 
-    <p>
+</div>
 
-        &copy; 2026 ESSU - Arteche
-
-    </p>
+<script src="profile.js"></script>
 
 </body>
-
 </html>

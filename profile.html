@@ -5,6 +5,97 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Profile | ESSU-AEC</title>
     <link rel="stylesheet" href="profile.css">
+    <style>
+        .contact-card{
+            border:2px solid black;
+            background:white;
+            margin-top:25px;
+            padding:25px;
+        }
+
+        .contact-card h2{
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        form{
+            width:70%;
+            margin:auto;
+        }
+
+        form label{
+            display:block;
+            margin-top: 1px;
+        
+            font-weight:bold;
+        }
+
+        form input,
+        form select,
+        form textarea{
+            width:100%;
+            padding:10px;
+            border:1px solid gray;
+            border-radius: 5px;
+        }
+
+        form input.error, form select.error, form textarea.error, .validation-group.error{
+            border:2px solid red;           
+        }
+
+        .error-message{
+            color:red;
+            display:block;
+            font-size:13px;
+            min-height:16px;
+            margin-top:5px;
+        }
+
+        .radio-group,
+        .checkbox-group{
+            display:flex;
+            gap:20px;
+            margin:10px 0;
+        }
+
+        .validation-group{
+            border:1px solid transparent;
+            padding:8px;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            margin-top:20px;
+            background:#1f4e79;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        .toast{
+            position:fixed;
+            right:25px;
+            top:25px;
+            color:white;
+            padding:12px 18px;
+            border-radius:5px;
+            display:none;
+            z-index:10;
+        }
+
+        .toast.show{
+            display:block;
+        }
+
+        .toast.error{
+            background:red;
+        }
+
+        .toast.success{
+            background:green;
+        }
+    </style>
 </head>
 <body>
 <div class="container">
@@ -25,7 +116,7 @@
     <!-- PROFILE CARD -->
     <section class="profile-card">
         <div class="profile-image">
-            <img src="./assets/images/irene.jpg"
+            <img src="assets/ruel.jpeg"
                  alt="Student Picture">
         </div>
         <div class="profile-details">
@@ -33,11 +124,11 @@
             <table>
                 <tr>
                     <th>Full Name</th>
-                    <td>Arayan Irene Marie</td>
+                    <td>maisoruel</td>
                 </tr>
                 <tr>
                     <th>Student Number</th>
-                    <td>23-05081</td>
+                    <td>23-04756</td>
                 </tr>
                 <tr>
                     <th>Program</th>
@@ -49,27 +140,23 @@
                 </tr>
                 <tr>
                     <th>Email</th>
-                    <td>arayanirene@gmail.com</td>
+                    <td>maisoruel@gmail.com</td>
                 </tr>
                 <tr>
                     <th>Address</th>
-                    <td>Brgy. Beri, Arteche, Eastern Samar</td>
+                    <td>Brgy. Balud, Arteche, Eastern Samar</td>
                 </tr>
             </table>
         </div>
     </section>
     <!-- CONTENT START -->
     <div class="content">
-        <div class="left-column">
+        <div class="left-column"gi>
             <!-- BIOGRAPHY CARD -->
             <section class="card">
                 <h2>Biography</h2>
                 <p>
-                    Irene Marie Arayan is a fourth-year Bachelor of Science in
-                    Information Technology student at Eastern Samar State University –
-                    Arteche Extension Campus. She is passionate about web development,
-                    programming, database management, networking, and creating innovative
-                    technology solutions that can help the community.
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Repellat soluta distinctio natus dicta molestias voluptas amet a libero veritatis. Culpa vero dolore quae laborum deserunt animi, cumque explicabo itaque iusto sapiente similique veritatis ea maiores possimus. Consectetur ut nulla reiciendis?
                 </p>
             </section>
  <!-- SKILLS -->
@@ -141,42 +228,56 @@
     <!-- CONTACT FORM -->
     <section class="contact-card">
         <h2>Contact the Student</h2>
-        <form>
-            <label>Full Name</label>
+        <form id="contactForm" novalidate>
+            <label for="fullName">Full Name</label>
             <input
+                id="fullName"
+                name="fullName"
                 type="text"
                 placeholder="Enter your full name">
-            <label>Email Address</label>
+            <small class="error-message"></small>
+            <label for="emailAddress">Email Address</label>
             <input
+                id="emailAddress"
+                name="emailAddress"
                 type="email"
                 placeholder="Enter your email">
-            <label>Course</label>
-            <select>
+            <small class="error-message"></small>
+            <label for="course">Course</label>
+            <select id="course" name="course">
+                <option value="">Select course</option>
                 <option>BSIT</option>
                 <option>BSEd</option>
                 <option>BEEd</option>
                 <option>BSHM</option>
             </select>
+            <small class="error-message"></small>
             <label>Gender</label>
-            <div class="radio-group">
-                <label><input type="radio" name="gender"> Male</label>
-                <label><input type="radio" name="gender"> Female</label>
+            <div class="radio-group validation-group" data-group="gender">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
             </div>
+            <small class="error-message"></small>
             <label>Interests</label>
-            <div class="checkbox-group">
-                <label><input type="checkbox"> Programming</label>
-                <label><input type="checkbox"> Networking</label>
-                <label><input type="checkbox"> Multimedia</label>
+            <div class="checkbox-group validation-group" data-group="interests">
+                <label><input type="checkbox" name="interests" value="Programming"> Programming</label>
+                <label><input type="checkbox" name="interests" value="Networking"> Networking</label>
+                <label><input type="checkbox" name="interests" value="Multimedia"> Multimedia</label>
             </div>
-            <label>Message</label>
+            <small class="error-message"></small>
+            <label for="message">Message</label>
             <textarea
+                id="message"
+                name="message"
                 rows="5"
                 placeholder="Write your message here"></textarea>
+            <small class="error-message"></small>
             <button type="submit">
                 Submit
             </button>
         </form>
     </section>
+    <div id="toast" class="toast"></div>
     <!-- SCHOOL LOCATION -->
     <section class="location">
         <h2>School Location</h2>
@@ -189,8 +290,122 @@
     <!-- FOOTER -->
     <footer>
         <p>&copy; 2026 Eastern Samar State University - Arteche Extension Campus</p>
-        <p>Created by Irene Marie Arayan</p>
     </footer>
 </div>
+<script>
+    var form = document.getElementById('contactForm');
+    var toast = document.getElementById('toast');
+
+    function toastMsg(text, kind){
+        toast.innerHTML = text;
+        toast.className = 'toast show ' + kind;
+
+        if(kind == 'success'){
+            toast.style.background = 'green';
+        }else{
+            toast.style.background = 'red';
+        }
+
+        toast.style.display = 'block';
+
+        setTimeout(function(){
+            toast.style.display = 'none';
+            toast.className = 'toast';
+        }, 2500);
+    }
+
+    function error(input, msg){
+        input.classList.add('error');
+        input.classList.remove('success');
+        input.nextElementSibling.innerHTML = msg;
+    }
+
+    function success(input){
+        input.classList.remove('error');
+        input.classList.add('success');
+        input.nextElementSibling.innerHTML = '';
+    }
+
+    function checkGroup(box, msg){
+        box.classList.add('error');
+        box.classList.remove('success');
+        box.nextElementSibling.innerHTML = msg;
+    }
+
+    function okGroup(box){
+        box.classList.remove('error');
+        box.classList.add('success');
+        box.nextElementSibling.innerHTML = '';
+    }
+
+    form.onsubmit = function(e){
+        e.preventDefault();
+
+        var valid = true;
+        var name = document.getElementById('fullName');
+        var email = document.getElementById('emailAddress');
+        var course = document.getElementById('course');
+        var message = document.getElementById('message');
+        var genderBox = document.querySelector('[data-group="gender"]');
+        var interestBox = document.querySelector('[data-group="interests"]');
+        var gender = document.querySelector('input[name="gender"]:checked');
+        var interests = document.querySelectorAll('input[name="interests"]:checked');
+        var emailCheck = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+        if(name.value.trim() == ''){
+            error(name, 'Full name is required');
+            valid = false;
+        }else{
+            success(name);
+        }
+
+        if(email.value.trim() == ''){
+            error(email, 'Email is required');
+            valid = false;
+        }else if(!email.value.trim().match(emailCheck)){
+            error(email, 'Invalid email address');
+            valid = false;
+        }else{
+            success(email);
+        }
+
+        if(course.value == ''){
+            error(course, 'Please select your course');
+            valid = false;
+        }else{
+            success(course);
+        }
+
+        if(!gender){
+            checkGroup(genderBox, 'Please select gender');
+            valid = false;
+        }else{
+            okGroup(genderBox);
+        }
+
+        if(interests.length == 0){
+            checkGroup(interestBox, 'Please select at least one interest');
+            valid = false;
+        }else{
+            okGroup(interestBox);
+        }
+
+        if(message.value.trim() == ''){
+            error(message, 'Message is required');
+            valid = false;
+        }else{
+            success(message);
+        }
+
+        if(valid){
+            toastMsg('Form submitted successfully!', 'success');
+            form.reset();
+            var green = document.querySelectorAll('.success');
+            for(var i = 0; i < green.length; i++){
+                green[i].classList.remove('success');
+            }
+        }
+    };
+</script>
 </body>
 </html>

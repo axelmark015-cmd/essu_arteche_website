@@ -171,129 +171,104 @@
         <!-- CONTACT FORM -->
         <section class="body-right contact-form">
 
-            <h2>Contact the Student</h2>
+              <section class="contact-form">
+        <h2>Contact Form</h2>
 
-            <form>
-
-        <p>
-
-            <label for="fullname">
-                Full Name:
-            </label>
-
-            <br>
-
+        <form id="contactForm">
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
             <input
-                type="text"
-                id="fullname"
-                name="fullname">
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter your full name"
+            />
+          </div>
 
-        </p>
-
-        <p>
-
-            <label for="email">
-                Email Address:
-            </label>
-
-            <br>
-
+          <!-- Email Address -->
+          <div class="form-group">
+            <label for="email">Email Address</label>
             <input
-                type="email"
-                id="email"
-                name="email">
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+            />
+          </div>
 
-        </p>
+          <!-- Course -->
+          <div class="form-group">
+            <label for="course">Course</label>
 
-        <p>
-
-            <label for="course">
-                Course:
-            </label>
-
-            <br>
-
-            <select id="course">
-
-                <option>BSIT</option>
-                <option>BSEd</option>
-                <option>BEEd</option>
-                <option>BSHM</option>
-
+            <select id="course" name="course">
+              <option value="">Select Course</option>
+              <option value="BSIT">BSIT</option>
+              <option value="BSEd">BSEd</option>
+              <option value="BEEd">BEEd</option>
+              <option value="BSHM">BSHM</option>
             </select>
+          </div>
 
-        </p>
+          <!-- Gender -->
+          <div class="form-group">
+            <label>Gender</label>
 
-        <p>
+            <div class="radio-group">
+              <label>
+                <input type="radio" name="gender" value="Male" />
+                Male
+              </label>
 
-            Gender
+              <label>
+                <input type="radio" name="gender" value="Female" />
+                Female
+              </label>
+            </div>
+          </div>
 
-            <br>
+          <!-- Interests -->
+          <div class="form-group">
+            <label>Interests</label>
 
-            <input
-                type="radio"
-                name="gender">
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="interests" value="Programming" />
+                Programming
+              </label>
 
-            Male
+              <label>
+                <input type="checkbox" name="interests" value="Networking" />
+                Networking
+              </label>
 
-            <br>
+              <label>
+                <input type="checkbox" name="interests" value="Multimedia" />
+                Multimedia
+              </label>
+            </div>
+          </div>
 
-            <input
-                type="radio"
-                name="gender">
-
-            Female
-
-        </p>
-
-        <p>
-
-            Interests
-
-            <br>
-
-            <input type="checkbox">
-
-            Programming
-
-            <br>
-
-            <input type="checkbox">
-
-            Networking
-
-            <br>
-
-            <input type="checkbox">
-
-            Multimedia
-
-        </p>
-
-        <p>
-
-            <label for="message">
-                Message
-            </label>
-
-            <br>
+          <!-- Message -->
+          <div class="form-group">
+            <label for="message">Message</label>
 
             <textarea
-                id="message"
-                rows="5"
-                cols="40"></textarea>
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Enter your message"
+            ></textarea>
+          </div>
 
-        </p>
+          <!-- Form Buttons -->
+          <div class="form-actions">
+            <input type="submit" value="Submit" />
 
-        <input type="submit" value="Submit">
-
-        <input type="reset" value="Clear">
-
-
-
-            </form>
-
-        </section>
+            <input type="reset" value="Clear" />
+          </div>
+        </form>
+      </section>
 
         <!-- LOCATION -->
         <section class="body-right location-iframe">
@@ -319,6 +294,8 @@
 
     </footer>
 
+    <script src="script.js"></script>
+    
 </body>
 
 </html>

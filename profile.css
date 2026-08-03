@@ -316,7 +316,7 @@
             font-weight: 600;
             font-size: 0.95rem;
             cursor: pointer;
-            transition: background 0.2s, transform 0.1s;
+            background: 0.2s, transform 0.1s;
         }
 
         .body-right .contact-form form .form-actions input[type="submit"] {

@@ -1,0 +1,135 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #eaf2fb;
+    color: #333;
+}
+
+.header {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.header h1 {
+    margin: 0 0 10px 0;
+}
+
+.header strong {
+    color: #f0c419;
+}
+
+.nav-links {
+    background-color: #1e3a5f;
+    text-align: center;
+    padding: 12px 0;
+    border-top: 2px solid #f0c419;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #f0c419;
+}
+
+.container {
+    padding: 30px;
+}
+
+.two-column {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.biography,
+.subjects {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 300px;
+}
+
+.biography h2,
+.subjects h2 {
+    color: #1e3a5f;
+    border-bottom: 2px solid #f0c419;
+    padding-bottom: 8px;
+}
+
+.profile-pic {
+    display: block;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #f0c419;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.contact-form,
+.school-location {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 25px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.contact-form input[type="submit"] {
+    width: auto;
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #1e3a5f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
